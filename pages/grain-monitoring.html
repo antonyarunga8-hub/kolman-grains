@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grain Monitoring — Kolman Grains</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <span class="logo-icon">KG</span>
+      <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="active">Products <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-products.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Grain Storage</h4>
+            <a href="grain-storage.html">Hermetic Bags</a>
+            <a href="grain-storage.html">Indoor Storage</a>
+            <a href="grain-storage.html">Outdoor Storage</a>
+            <a href="grain-storage.html">Container Liners</a>
+            <a href="grain-storage.html">Bag Farm System</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Monitoring</h4>
+            <a href="grain-monitoring.html">IoT Sensor Systems</a>
+            <a href="grain-monitoring.html">Dashboard Interface</a>
+            <a href="grain-monitoring.html">Real-Time Alerts</a>
+            <a href="grain-monitoring.html">Wireless Sensor Spear</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Analysers</h4>
+            <a href="grain-analysers.html">O2 Analysers</a>
+            <a href="grain-analysers.html">Moisture Meters</a>
+            <a href="grain-analysers.html">Rice Quality Kits</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Drying</h4>
+            <a href="grain-drying.html">Collapsible Dryer Case</a>
+            <a href="grain-drying.html">Bubble Dryer</a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="learn.html">Learn <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-learn.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Blogs &amp; Articles</h4>
+            <a href="learn.html">Grain Storage</a>
+            <a href="learn.html">Grain Monitoring</a>
+            <a href="learn.html">Grain Analysers</a>
+            <strong class="nav-section-label">Stories from the Field</strong>
+            <strong class="nav-section-label">Press Releases</strong>
+          </div>
+          <div class="dropdown-col">
+            <h4>Pillar Pages</h4>
+            <a href="learn.html">Post-Harvest Management</a>
+            <a href="learn.html">Hermetic Technology</a>
+            <a href="sustainability.html">Sustainability</a>
+            <a href="learn.html">Climate-Smart Agriculture</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Libraries</h4>
+            <a href="learn.html">Resources</a>
+            <a href="learn.html">Educational Media</a>
+            <a href="learn.html">Impact Report 2025</a>
+            <a href="learn.html">Product Videos &amp; Manual</a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="about.html">About Us <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-about.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Company</h4>
+            <a href="about.html">Who We Are</a>
+            <a href="about.html">Testimonials</a>
+            <a href="sustainability.html">Sustainability</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Our People</h4>
+            <a href="about.html">Founder's Story</a>
+            <a href="about.html">Board of Directors</a>
+            <a href="about.html">Senior Management</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Highlights</h4>
+            <a href="about.html">Certifications</a>
+            <a href="about.html">Careers</a>
+            <a href="learn.html">Press Releases</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Contact</h4>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="lang-toggle">EN</span>
+      <a href="contact.html" class="btn-inquire">Inquire</a>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <p class="eyebrow">Grain Monitoring</p>
+    <h1>Know Your Grain.<br />Always. Anywhere.</h1>
+    <p>Real-time IoT sensor systems that track temperature, moisture, and CO₂ inside every silo and storage unit — delivering actionable alerts before losses occur.</p>
+  </div>
+</section>
+
+<!-- WAVE -->
+<div class="wave-divider">
+  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+  </svg>
+</div>
+
+<!-- DASHBOARD MOCK -->
+<section class="monitoring-ui">
+  <div class="container">
+    <h2>Live <span class="green">Monitoring Dashboard</span></h2>
+    <p style="color:var(--text-mid);margin-bottom:2rem;font-size:.97rem">A preview of the Kolman Grains cloud dashboard — giving you full visibility of grain conditions across all your storage units in real time.</p>
+    <div class="dashboard-mock">
+      <div class="dash-header">
+        <h3>📊 Kolman Monitor — Nairobi Warehouse Complex</h3>
+        <div class="dash-status">
+          <span class="status-chip"><span class="status-dot green-dot"></span> 4 Units Online</span>
+          <span class="status-chip"><span class="status-dot orange-dot"></span> 1 Alert</span>
+        </div>
+      </div>
+      <div class="dash-metrics">
+        <div class="metric-card">
+          <div class="metric-label">Avg. Temperature — Silo A</div>
+          <div class="metric-value">23.4</div>
+          <div class="metric-unit">°C — Normal Range</div>
+        </div>
+        <div class="metric-card alert">
+          <div class="metric-label">Moisture Level — Silo B ⚠️</div>
+          <div class="metric-value">16.2</div>
+          <div class="metric-unit">% — Above Threshold</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">CO₂ Concentration — Silo A</div>
+          <div class="metric-value">0.8</div>
+          <div class="metric-unit">% — Hermetic Seal Active</div>
+        </div>
+      </div>
+      <div style="color:rgba(255,255,255,.4);font-size:.78rem;border-top:1px solid rgba(255,255,255,.08);padding-top:1rem">
+        Last synced: Today at 14:32 EAT &nbsp;|&nbsp; 5 sensor nodes active &nbsp;|&nbsp; Next sync in 28 min
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section" style="background:var(--grey)">
+  <div class="container">
+    <div class="section-header">
+      <h2>Monitoring <span class="green">Systems &amp; Hardware</span></h2>
+      <p>From intelligent grain bin systems to handheld devices and wireless spears — Kolman offers the full spectrum of grain monitoring hardware for every scale of operation.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-card-img">🧠</div>
+        <div class="product-card-body">
+          <h3>TMS6000 — Intelligent Grain Monitoring</h3>
+          <p>Our flagship grain bin monitoring system with multi-point temperature and moisture cables, headspace CO₂ sensing, and full cloud integration via the Kolman Manager platform.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">📶</div>
+        <div class="product-card-body">
+          <h3>TMS6000 Link — Wireless Monitoring</h3>
+          <p>The wireless variant of our TMS6000 system — eliminating cabling complexity for large silo installations. LoRaWAN connectivity with up to 10 km range in open environments.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">📱</div>
+        <div class="product-card-body">
+          <h3>TMS2000 — Handheld Grain Monitoring</h3>
+          <p>A portable handheld unit for spot-checking temperature and moisture levels across bags, bins, and bulk storage — ideal for field agents and collection points.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">🌡️</div>
+        <div class="product-card-body">
+          <h3>Temperature Sensor Cable</h3>
+          <p>Multi-point temperature sensor cables designed for vertical insertion into grain bulk — providing a complete thermal profile from top to bottom of any storage unit.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">💧</div>
+        <div class="product-card-body">
+          <h3>Moisture Sensor Cable</h3>
+          <p>High-accuracy moisture sensor cables calibrated for maize, wheat, rice, and sorghum — providing real-time moisture readings at multiple depths within the grain mass.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">☁️</div>
+        <div class="product-card-body">
+          <h3>Kolman Manager Software</h3>
+          <p>Cloud-based monitoring dashboard with real-time alerts, historical trend analysis, multi-site management, and mobile app access — available on web, iOS, and Android.</p>
+          <a href="#" class="btn-outline-green">View Platform</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO SECTION -->
+<section class="info-section">
+  <div class="container">
+    <div class="info-grid">
+      <div class="info-text">
+        <span class="label-tag">Why Monitor?</span>
+        <h2>Catch Problems <span class="green">Before They Cost You</span></h2>
+        <p>Most grain storage losses are preventable — if you know about them early enough. A single temperature spike, undetected moisture pocket, or broken seal can wipe out months of stored value. Kolman's monitoring systems give you eyes inside every unit, 24/7.</p>
+        <ul class="info-list">
+          <li>Real-time alerts via SMS and mobile app</li>
+          <li>Multi-point sensing — no blind spots</li>
+          <li>Historical data for insurance and compliance</li>
+          <li>Wireless options — no costly cabling</li>
+          <li>Integrates with aeration and ventilation controls</li>
+          <li>Scales from a single silo to a national network</li>
+        </ul>
+      </div>
+      <div class="info-visual">📡</div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS TABLE -->
+<section class="specs-section">
+  <div class="container">
+    <h2>System <span class="green">Specifications</span></h2>
+    <table class="specs-table">
+      <thead>
+        <tr>
+          <th>System</th>
+          <th>Sensors</th>
+          <th>Connectivity</th>
+          <th>Range</th>
+          <th>Best For</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>TMS6000</td>
+          <td>Temp, Moisture, CO₂, Headspace</td>
+          <td>Ethernet / 4G</td>
+          <td>Up to 50 cables/unit</td>
+          <td>Large silos &amp; warehouses</td>
+        </tr>
+        <tr>
+          <td>TMS6000 Link</td>
+          <td>Temp, Moisture, CO₂</td>
+          <td>LoRaWAN wireless</td>
+          <td>Up to 10 km</td>
+          <td>Remote &amp; off-grid sites</td>
+        </tr>
+        <tr>
+          <td>TMS2000</td>
+          <td>Temp, Moisture</td>
+          <td>Bluetooth + USB sync</td>
+          <td>Handheld — point check</td>
+          <td>Field agents &amp; spot checks</td>
+        </tr>
+        <tr>
+          <td>Wireless Sensor Spear</td>
+          <td>Temp, Moisture</td>
+          <td>Bluetooth Low Energy</td>
+          <td>30 m</td>
+          <td>Bag farms &amp; flat storage</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>See Your Grain. In Real Time.</h2>
+    <p>Request a demo of the Kolman monitoring platform or speak to our team about deploying sensors across your storage network.</p>
+    <a href="mailto:info@kolmangrains.com" class="btn-white">Request a Demo</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">KG</span>
+        <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+      </div>
+      <p>Protecting Africa's harvest through innovative grain storage, monitoring, analysis, and drying solutions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Articles</a>
+      <a href="#">Press Release</a>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <a href="grain-storage.html">Grain Storage</a>
+      <a href="grain-monitoring.html">Grain Monitoring</a>
+      <a href="grain-analysers.html">Grain Analysers</a>
+      <a href="grain-drying.html">Grain Drying</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Help</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">FAQs</a>
+    </div>
+    <div class="footer-col footer-newsletter">
+      <h4>Connect with Us!</h4>
+      <input type="email" placeholder="Email" />
+      <input type="text" placeholder="First Name" />
+      <button class="btn-primary" style="width:100%;margin-top:.5rem;cursor:pointer">Submit</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

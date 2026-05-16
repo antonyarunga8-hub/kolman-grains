@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Kolman Grains</title>
+  <meta name="description" content="Learn about Kolman Grains — our mission, team, and 25+ years of protecting harvests across Africa through innovative grain engineering solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <span class="logo-icon">KG</span>
+      <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#">Products <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-products.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col"><h4>Grain Storage</h4><a href="grain-storage.html">Hermetic Bags</a><a href="grain-storage.html">Indoor Storage</a><a href="grain-storage.html">Outdoor Storage</a><a href="grain-storage.html">Container Liners</a><a href="grain-storage.html">Bag Farm System</a></div>
+          <div class="dropdown-col"><h4>Grain Monitoring</h4><a href="grain-monitoring.html">IoT Sensor Systems</a><a href="grain-monitoring.html">Dashboard Interface</a><a href="grain-monitoring.html">Real-Time Alerts</a><a href="grain-monitoring.html">Wireless Sensor Spear</a></div>
+          <div class="dropdown-col"><h4>Grain Analysers</h4><a href="grain-analysers.html">O2 Analysers</a><a href="grain-analysers.html">Moisture Meters</a><a href="grain-analysers.html">Rice Quality Kits</a></div>
+          <div class="dropdown-col"><h4>Grain Drying</h4><a href="grain-drying.html">Collapsible Dryer Case</a><a href="grain-drying.html">Bubble Dryer</a></div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="learn.html">Learn <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-learn.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col"><h4>Blogs &amp; Articles</h4><a href="learn.html">Grain Storage</a><a href="learn.html">Grain Monitoring</a><a href="learn.html">Grain Analysers</a><strong class="nav-section-label">Stories from the Field</strong><strong class="nav-section-label">Press Releases</strong></div>
+          <div class="dropdown-col"><h4>Pillar Pages</h4><a href="learn.html">Post-Harvest Management</a><a href="learn.html">Hermetic Technology</a><a href="sustainability.html">Sustainability</a><a href="learn.html">Climate-Smart Agriculture</a></div>
+          <div class="dropdown-col"><h4>Libraries</h4><a href="learn.html">Resources</a><a href="learn.html">Educational Media</a><a href="learn.html">Impact Report 2025</a><a href="learn.html">Product Videos &amp; Manual</a></div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="about.html" class="active">About Us <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-about.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col"><h4>Company</h4><a href="about.html">Who We Are</a><a href="about.html">Testimonials</a><a href="sustainability.html">Sustainability</a></div>
+          <div class="dropdown-col"><h4>Our People</h4><a href="about.html">Founder's Story</a><a href="about.html">Board of Directors</a><a href="about.html">Senior Management</a></div>
+          <div class="dropdown-col"><h4>Highlights</h4><a href="about.html">Certifications</a><a href="about.html">Careers</a><a href="learn.html">Press Releases</a></div>
+          <div class="dropdown-col"><h4>Contact</h4><a href="contact.html">Contact Us</a></div>
+        </div>
+      </li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="lang-toggle">EN</span>
+      <a href="contact.html" class="btn-inquire">Inquire</a>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <p class="eyebrow">About Kolman Grains</p>
+    <h1>Engineering a<br />Hunger-Free Africa.</h1>
+    <p>For over 25 years, Kolman Grains has been at the forefront of post-harvest innovation — building the tools, systems, and knowledge that keep Africa's harvests safe from field to market.</p>
+  </div>
+</section>
+
+<!-- WAVE -->
+<div class="wave-divider">
+  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+  </svg>
+</div>
+
+<!-- WHO WE ARE / WHAT WE DO / WHY IT MATTERS TABS -->
+<section class="about-tabs-section">
+  <div class="container">
+    <div class="about-tab-nav">
+      <button class="about-tab-btn active" onclick="switchAboutTab('who', this)">Who We Are</button>
+      <button class="about-tab-btn" onclick="switchAboutTab('what', this)">What We Do</button>
+      <button class="about-tab-btn" onclick="switchAboutTab('why', this)">Why It Matters</button>
+    </div>
+
+    <div class="about-tab-content active" id="about-who">
+      <div class="info-grid">
+        <div class="info-text">
+          <span class="label-tag">Our Story</span>
+          <h2>Born from the <span class="green">Fields of Africa</span></h2>
+          <p>Kolman Grains was founded with a single, clear mission: to stop the staggering waste of grain that occurs between harvest and market across Sub-Saharan Africa. We saw farmers work entire seasons only to lose 30–40% of their crop to insects, moisture, and poor storage — and we knew engineering could fix that.</p>
+          <p style="margin-top:1rem">From our base in Nairobi, we've grown into a continent-wide operation — partnering with governments, NGOs, cooperatives, and individual farmers across 40+ countries to deploy storage, monitoring, analysis, and drying solutions that genuinely work in African conditions.</p>
+          <ul class="info-list" style="margin-top:1.5rem">
+            <li>Founded in Nairobi, Kenya</li>
+            <li>25+ years of post-harvest engineering</li>
+            <li>Active in 40+ countries across Africa</li>
+            <li>2M+ farmers supported to date</li>
+            <li>Certified by leading international standards bodies</li>
+          </ul>
+        </div>
+        <div class="info-visual">🌍</div>
+      </div>
+    </div>
+
+    <div class="about-tab-content" id="about-what" style="display:none">
+      <div class="info-grid">
+        <div class="info-text">
+          <span class="label-tag">Our Work</span>
+          <h2>End-to-End <span class="green">Post-Harvest Solutions</span></h2>
+          <p>Kolman Grains covers the full post-harvest value chain — from the moment grain leaves the field to the point it reaches the buyer. Our four solution pillars work independently or together as a complete integrated system.</p>
+          <ul class="info-list" style="margin-top:1.5rem">
+            <li>Hermetic storage — zero-chemical insect elimination</li>
+            <li>IoT monitoring — real-time temperature, moisture and CO₂</li>
+            <li>Grain analysers — field-grade quality measurement tools</li>
+            <li>Drying systems — solar and electric bubble dryers</li>
+            <li>Training and field support across all product lines</li>
+            <li>Government and NGO programme partnerships</li>
+          </ul>
+        </div>
+        <div class="info-visual">⚙️</div>
+      </div>
+    </div>
+
+    <div class="about-tab-content" id="about-why" style="display:none">
+      <div class="info-grid">
+        <div class="info-text">
+          <span class="label-tag">Our Vision</span>
+          <h2>We Do This Because <span class="green">It Matters</span></h2>
+          <p>Sub-Saharan Africa loses an estimated $4 billion worth of grain to post-harvest losses every year. That's not just lost income for farmers — it's lost nutrition, lost food security, and lost futures for millions of families.</p>
+          <p style="margin-top:1rem">Every hermetic bag sealed, every moisture alert triggered, every silo monitored is one step closer to a continent where no harvest goes to waste. That's not a marketing line — it's why we come to work.</p>
+          <ul class="info-list" style="margin-top:1.5rem">
+            <li>$4B+ in annual post-harvest losses across SSA</li>
+            <li>Up to 40% of maize lost before it reaches the market</li>
+            <li>Kolman solutions reduce losses by an average of 30%</li>
+            <li>Every tonne saved feeds more families</li>
+            <li>Better storage = better prices for farmers</li>
+          </ul>
+        </div>
+        <div class="info-visual">❤️</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-number" data-target="40">0</span><span class="stat-suffix">+</span></div>
+        <p>Countries Served</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-number" data-target="2">0</span><span class="stat-suffix">M+</span></div>
+        <p>Farmers Supported</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-number" data-target="30">0</span><span class="stat-suffix">%</span></div>
+        <p>Average Loss Reduction</p>
+      </div>
+      <div class="stat-item">
+        <div class="stat-row"><span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span></div>
+        <p>Years of Innovation</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our <span class="green">Leadership Team</span></h2>
+      <p>The people driving Kolman Grains' mission across Africa — engineers, agronomists, and business leaders united by a shared purpose.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">👨🏾‍💼</div>
+        <h3>David Kolman</h3>
+        <span>Founder &amp; CEO</span>
+        <p>25+ years in agricultural engineering. Built Kolman Grains from a single warehouse project in Nakuru into a continent-wide operation.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👩🏾‍🔬</div>
+        <h3>Dr. Amina Osei</h3>
+        <span>Chief Technology Officer</span>
+        <p>PhD in Post-Harvest Technology from Wageningen University. Leads R&amp;D on hermetic systems and IoT sensor integration.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👨🏿‍💻</div>
+        <h3>Brian Otieno</h3>
+        <span>Head of Engineering</span>
+        <p>Mechanical engineer with 15 years designing grain storage and drying infrastructure across East and West Africa.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👩🏽‍🌾</div>
+        <h3>Grace Ndungu</h3>
+        <span>Director of Field Operations</span>
+        <p>Oversees deployment, training, and after-sales support across all Kolman field programmes in 40+ countries.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="specs-section">
+  <div class="container">
+    <h2>Certifications &amp; <span class="green">Standards</span></h2>
+    <table class="specs-table">
+      <thead>
+        <tr>
+          <th>Certification</th>
+          <th>Issuing Body</th>
+          <th>Scope</th>
+          <th>Valid Until</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>ISO 9001:2015</td>
+          <td>Bureau Veritas</td>
+          <td>Quality Management — Design &amp; Manufacturing</td>
+          <td>2027</td>
+        </tr>
+        <tr>
+          <td>ISO 14001:2015</td>
+          <td>SGS</td>
+          <td>Environmental Management Systems</td>
+          <td>2027</td>
+        </tr>
+        <tr>
+          <td>KEBS Certification</td>
+          <td>Kenya Bureau of Standards</td>
+          <td>Grain Storage Equipment — Kenya Market</td>
+          <td>2026</td>
+        </tr>
+        <tr>
+          <td>FAO Approved Supplier</td>
+          <td>Food &amp; Agriculture Organization</td>
+          <td>Hermetic Storage — Emergency Food Security Programmes</td>
+          <td>Ongoing</td>
+        </tr>
+        <tr>
+          <td>PICS Programme Partner</td>
+          <td>Purdue University / USAID</td>
+          <td>Post-Harvest Innovation &amp; Training</td>
+          <td>Ongoing</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Work With Us.</h2>
+    <p>Whether you're a government agency, NGO, cooperative, or individual farmer — we'd love to talk about how Kolman Grains can protect your harvest.</p>
+    <a href="contact.html" class="btn-white">Get in Touch</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">KG</span>
+        <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+      </div>
+      <p>Protecting Africa's harvest through innovative grain storage, monitoring, analysis, and drying solutions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="about.html">About Us</a>
+      <a href="#">Articles</a>
+      <a href="#">Press Release</a>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <a href="grain-storage.html">Grain Storage</a>
+      <a href="grain-monitoring.html">Grain Monitoring</a>
+      <a href="grain-analysers.html">Grain Analysers</a>
+      <a href="grain-drying.html">Grain Drying</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Help</h4>
+      <a href="contact.html">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">FAQs</a>
+    </div>
+    <div class="footer-col footer-newsletter">
+      <h4>Connect with Us!</h4>
+      <input type="email" placeholder="Email" />
+      <input type="text" placeholder="First Name" />
+      <button class="btn-primary" style="width:100%;margin-top:.5rem;cursor:pointer">Submit</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script>
+function switchAboutTab(tab, btn) {
+  document.querySelectorAll('.about-tab-content').forEach(el => el.style.display = 'none');
+  document.querySelectorAll('.about-tab-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById('about-' + tab).style.display = 'block';
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>

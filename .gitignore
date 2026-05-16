@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Local dev
+*.log
+*.env
+.env.local
+
+# XAMPP / server
+/xampp/
+/htdocs/

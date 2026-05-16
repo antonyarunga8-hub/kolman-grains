@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grain Analysers — Kolman Grains</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <span class="logo-icon">KG</span>
+      <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li class="has-dropdown">
+        <a href="#" class="active">Products <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-products.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Grain Storage</h4>
+            <a href="grain-storage.html">Hermetic Bags</a>
+            <a href="grain-storage.html">Indoor Storage</a>
+            <a href="grain-storage.html">Outdoor Storage</a>
+            <a href="grain-storage.html">Container Liners</a>
+            <a href="grain-storage.html">Bag Farm System</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Monitoring</h4>
+            <a href="grain-monitoring.html">IoT Sensor Systems</a>
+            <a href="grain-monitoring.html">Dashboard Interface</a>
+            <a href="grain-monitoring.html">Real-Time Alerts</a>
+            <a href="grain-monitoring.html">Wireless Sensor Spear</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Analysers</h4>
+            <a href="grain-analysers.html">O2 Analysers</a>
+            <a href="grain-analysers.html">Moisture Meters</a>
+            <a href="grain-analysers.html">Rice Quality Kits</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Grain Drying</h4>
+            <a href="grain-drying.html">Collapsible Dryer Case</a>
+            <a href="grain-drying.html">Bubble Dryer</a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="learn.html">Learn <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-learn.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Blogs &amp; Articles</h4>
+            <a href="learn.html">Grain Storage</a>
+            <a href="learn.html">Grain Monitoring</a>
+            <a href="learn.html">Grain Analysers</a>
+            <strong class="nav-section-label">Stories from the Field</strong>
+            <strong class="nav-section-label">Press Releases</strong>
+          </div>
+          <div class="dropdown-col">
+            <h4>Pillar Pages</h4>
+            <a href="learn.html">Post-Harvest Management</a>
+            <a href="learn.html">Hermetic Technology</a>
+            <a href="sustainability.html">Sustainability</a>
+            <a href="learn.html">Climate-Smart Agriculture</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Libraries</h4>
+            <a href="learn.html">Resources</a>
+            <a href="learn.html">Educational Media</a>
+            <a href="learn.html">Impact Report 2025</a>
+            <a href="learn.html">Product Videos &amp; Manual</a>
+          </div>
+        </div>
+      </li>
+      <li class="has-dropdown">
+        <a href="about.html">About Us <span class="arrow">&#9662;</span></a>
+        <div class="dropdown dropdown-wide">
+          <div class="dropdown-highlight"><img src="../images/nav-about.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
+          <div class="dropdown-col">
+            <h4>Company</h4>
+            <a href="about.html">Who We Are</a>
+            <a href="about.html">Testimonials</a>
+            <a href="sustainability.html">Sustainability</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Our People</h4>
+            <a href="about.html">Founder's Story</a>
+            <a href="about.html">Board of Directors</a>
+            <a href="about.html">Senior Management</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Highlights</h4>
+            <a href="about.html">Certifications</a>
+            <a href="about.html">Careers</a>
+            <a href="learn.html">Press Releases</a>
+          </div>
+          <div class="dropdown-col">
+            <h4>Contact</h4>
+            <a href="contact.html">Contact Us</a>
+          </div>
+        </div>
+      </li>
+      <li><a href="sustainability.html">Sustainability</a></li>
+    </ul>
+    <div class="nav-right">
+      <span class="lang-toggle">EN</span>
+      <a href="contact.html" class="btn-inquire">Inquire</a>
+    </div>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <p class="eyebrow">Grain Analysers</p>
+    <h1>Precision Quality.<br />Right in the Field.</h1>
+    <p>From O₂ analysers that verify hermetic seal integrity to moisture meters and rice quality kits — Kolman's analyser range puts lab-grade grain quality data in your hands, wherever you are.</p>
+  </div>
+</section>
+
+<!-- WAVE -->
+<div class="wave-divider">
+  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+  </svg>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Analyser <span class="green">Product Range</span></h2>
+      <p>Every instrument in our analyser range is field-tested across African grain markets — built to deliver reliable, repeatable results under real-world conditions.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-card-img">🫧</div>
+        <div class="product-card-body">
+          <h3>O₂ Analyser</h3>
+          <p>Verifies the oxygen level inside hermetic storage units to confirm seal integrity. Essential for quality assurance in hermetic bag and silo systems — a sealed unit reads below 1% O₂.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">💧</div>
+        <div class="product-card-body">
+          <h3>Moisture Meter 5</h3>
+          <p>A professional-grade grain moisture meter calibrated for over 20 crop types — including maize, wheat, rice, sorghum, and millet. Fast readings with ±0.5% accuracy.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">🌾</div>
+        <div class="product-card-body">
+          <h3>IRRI Rice Quality Kit</h3>
+          <p>A portable kit for assessing rice quality at collection points — measuring whiteness, chalkiness, broken grain percentage, and milling yield. Developed with IRRI standards.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">🔬</div>
+        <div class="product-card-body">
+          <h3>C-Pro Grain Moisture Meter</h3>
+          <p>Entry-level moisture meter for smallholder cooperatives and collection points. Rugged, simple interface, and calibrated for the most common African staple crops.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">📏</div>
+        <div class="product-card-body">
+          <h3>Wireless Sensor Spear</h3>
+          <p>A versatile wireless spear that measures both temperature and moisture at point of insertion — ideal for bag farms, flat storage, and spot-checking bulk grain without disturbing the stack.</p>
+          <a href="#" class="btn-outline-green">View Specs</a>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-card-img">📲</div>
+        <div class="product-card-body">
+          <h3>Kolman Analyser App</h3>
+          <p>Connects to all Bluetooth-enabled Kolman analysers — logging readings, tagging locations, and generating quality reports that can be shared instantly with buyers or warehouse managers.</p>
+          <a href="#" class="btn-outline-green">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFO SECTION -->
+<section class="info-section" style="background:var(--grey)">
+  <div class="container">
+    <div class="info-grid">
+      <div class="info-text">
+        <span class="label-tag">Why Analyse?</span>
+        <h2>Better Data. <span class="green">Better Decisions.</span></h2>
+        <p>Grain quality analysis at the point of storage and sale is the difference between a commodity that commands a premium and one that gets rejected. Kolman's analyser tools help farmers, cooperatives, and traders make informed decisions at every step of the value chain.</p>
+        <ul class="info-list">
+          <li>Verify hermetic seal O₂ levels in under 60 seconds</li>
+          <li>Measure moisture before storage to prevent spoilage</li>
+          <li>Grade rice for milling yield and export standards</li>
+          <li>Reduce rejection rates at buyer collection points</li>
+          <li>Generate digital quality records for compliance</li>
+          <li>Compatible with Kolman Manager cloud platform</li>
+        </ul>
+      </div>
+      <div class="info-visual">🔬</div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECS TABLE -->
+<section class="specs-section">
+  <div class="container">
+    <h2>Analyser <span class="green">Specifications</span></h2>
+    <table class="specs-table">
+      <thead>
+        <tr>
+          <th>Instrument</th>
+          <th>Measurement</th>
+          <th>Accuracy</th>
+          <th>Crops Supported</th>
+          <th>Connectivity</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>O₂ Analyser</td>
+          <td>Oxygen %</td>
+          <td>±0.1%</td>
+          <td>All hermetic storage</td>
+          <td>Standalone readout</td>
+        </tr>
+        <tr>
+          <td>Moisture Meter 5</td>
+          <td>Moisture %</td>
+          <td>±0.5%</td>
+          <td>20+ crop types</td>
+          <td>Bluetooth + USB</td>
+        </tr>
+        <tr>
+          <td>C-Pro Moisture Meter</td>
+          <td>Moisture %</td>
+          <td>±1.0%</td>
+          <td>Maize, wheat, rice, sorghum</td>
+          <td>Standalone readout</td>
+        </tr>
+        <tr>
+          <td>IRRI Rice Quality Kit</td>
+          <td>Whiteness, chalkiness, milling yield</td>
+          <td>IRRI certified</td>
+          <td>All rice varieties</td>
+          <td>Manual + app logging</td>
+        </tr>
+        <tr>
+          <td>Wireless Sensor Spear</td>
+          <td>Temperature + Moisture</td>
+          <td>±0.5% / ±0.3°C</td>
+          <td>All bulk grain</td>
+          <td>Bluetooth LE</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Measure What Matters.</h2>
+    <p>Speak to our team about the right analyser toolkit for your operation — from a single farm to a national grain trading network.</p>
+    <a href="mailto:info@kolmangrains.com" class="btn-white">Talk to Our Team</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="logo-icon">KG</span>
+        <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+      </div>
+      <p>Protecting Africa's harvest through innovative grain storage, monitoring, analysis, and drying solutions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Articles</a>
+      <a href="#">Press Release</a>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <a href="grain-storage.html">Grain Storage</a>
+      <a href="grain-monitoring.html">Grain Monitoring</a>
+      <a href="grain-analysers.html">Grain Analysers</a>
+      <a href="grain-drying.html">Grain Drying</a>
+    </div>
+    <div class="footer-col">
+      <h4>Get Help</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">FAQs</a>
+    </div>
+    <div class="footer-col footer-newsletter">
+      <h4>Connect with Us!</h4>
+      <input type="email" placeholder="Email" />
+      <input type="text" placeholder="First Name" />
+      <button class="btn-primary" style="width:100%;margin-top:.5rem;cursor:pointer">Submit</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
