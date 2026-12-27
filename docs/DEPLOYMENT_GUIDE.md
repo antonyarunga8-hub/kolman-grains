@@ -10,10 +10,12 @@ npm ci
 npm test
 ```
 
-## First deploy of this version
+## Turning on the enquiry form
+
+This version went live on 27 December 2026 with form detection still off.
 
 1. In Netlify, open **Forms** and choose **Enable form detection**. Detection only applies to deploys made afterwards.
-2. Push `main`, or if it is already pushed, use **Deploys > Trigger deploy**.
+2. Redeploy: **Deploys > Trigger deploy**, or push a commit.
 3. Check that a form called `enquiry` now appears under **Forms**.
 4. Under **Forms > Submission notifications**, add an email notification to an inbox the client reads.
 5. Send a real enquiry from `/pages/contact`. Confirm that the page shows success, the entry appears in Netlify, the email arrives, and replying to it goes to the visitor. Look in Netlify's spam list if it is missing.
@@ -27,7 +29,7 @@ Check your Netlify plan's current form allowance.
 - [ ] `/README.md`, `/docs/QA_REPORT.md`, `/tools/sync.mjs` and `/partials/header.html` return 404
 - [ ] Response headers include `content-security-policy`
 
-The blocked paths were tested only on the local preview. Netlify does not clearly document a forced redirect with a 404 status, so check them on the first deploy.
+These passed on the first deploy, 27 December 2026.
 
 `node tools/lighthouse.mjs https://kolmangrains.netlify.app` measures the live site.
 

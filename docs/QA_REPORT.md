@@ -1,6 +1,6 @@
 # QA report
 
-Run on 27 December 2026 on Windows 11 with Node.js 26.15.0 and Chrome 159, against the **local preview**, which applies the headers and blocked paths from `netlify.toml`. **The live deploy of this version has not been tested, because it has not been deployed.**
+Run on 27 December 2026 on Windows 11 with Node.js 26.15.0 and Chrome 159, against the **local preview**, which applies the headers and blocked paths from `netlify.toml`. Checks on the live site are listed separately below.
 
 ## Results
 
@@ -49,15 +49,29 @@ Accessibility, best practices and SEO scored 100 on all five pages in both modes
 | Focus could miss a menu opened a moment earlier when reduced motion was on | Panel becomes focusable immediately |
 | Alerts table cut off at desktop width | Given the full page width |
 
-## Confirmed on the live host
+## Live site, after deploying `8e5fc2e` on 27 December 2026
+
+| Check | Result |
+|---|---|
+| CSS, JavaScript, sitemap and robots.txt | Identical to the commit |
+| All 22 public pages in Chrome at 1440px | Loaded with no console, policy or HTTP errors and no third-party requests |
+| Unknown addresses | Site's own 404 page, status 404 |
+| `/README.md`, `/docs/`, `/tools/`, `/partials/` files | 404 |
+| Security and font cache headers | Present as configured |
+| Enquiry form | **Not registered yet.** Netlify still serves the form's `data-netlify` attribute, which it removes once detection is on. |
+| Lighthouse | No usable result. The test machine's connection was dropping, for other websites too. |
+
+`/readme.md` in lower case is still served, because Netlify ignores letter case for files but not for redirects. The file holds nothing private.
+
+## Confirmed on the live host before deploying
 
 - Posting an unregistered form name to the current site returns 404 with `x-nf-request-id`, which the form relies on to detect failure.
-- v1.0 serves `README.md` and `_navbar-reference.html` to the public today. This version stops that.
+- v1.0 served `README.md` and `_navbar-reference.html` to the public.
 
 ## Not tested
 
 - A real enquiry reaching an inbox: needs form detection and a recipient
-- Headers and blocked paths on Netlify itself
+- Live performance, and the live site at phone sizes
 - Firefox, Safari and physical phones. Phone checks used Chrome with a small screen and touch.
 - Screen readers. axe finds only some accessibility problems, so this is not a claim of full WCAG 2.2 AA conformance.
 - Field Core Web Vitals, which need real visitors

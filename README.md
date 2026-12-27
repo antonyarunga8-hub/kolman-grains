@@ -6,7 +6,7 @@ Static HTML, CSS and JavaScript, hosted on Netlify. There is no build step and n
 
 **Live site:** https://kolmangrains.netlify.app (Netlify deploys every push to `main`)
 
-> **Status:** the website is built and tested locally. It is not ready to promote publicly until the open items in [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md) are closed. The first is switching on form detection in Netlify: until then the enquiry form tells visitors that sending failed.
+> **Status:** the website is live. It is not ready to promote until the open items in [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md) are closed. The first is switching on form detection in Netlify: until then the enquiry form tells visitors that sending failed.
 
 ## Preview
 
