@@ -18,3 +18,10 @@ Thumbs.db
 # XAMPP / server
 /xampp/
 /htdocs/
+
+# Tooling
+node_modules/
+tools/reports/
+
+# Netlify CLI
+.netlify/

@@ -1,0 +1,7 @@
+{
+  "siteUrl": "https://kolmangrains.netlify.app",
+  "siteName": "Kolman Grains",
+  "socialImage": "images/social-share.jpg",
+  "socialImageAlt": "Kolman Grains: maize bags stacked in a store",
+  "noindex": ["404.html", "pages/thank-you.html"]
+}

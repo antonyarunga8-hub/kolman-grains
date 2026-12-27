@@ -1,0 +1,20 @@
+{
+  "name": "kolman-grains-tools",
+  "private": true,
+  "type": "module",
+  "description": "Development-only tooling. Nothing here is needed to serve the site.",
+  "scripts": {
+    "sync": "node sync.mjs",
+    "check": "node sync.mjs --check && node check-site.mjs",
+    "serve": "node serve.mjs",
+    "test": "npm run check && node browser-tests.mjs",
+    "lighthouse": "node lighthouse.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.9.1",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}
