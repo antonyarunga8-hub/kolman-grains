@@ -1,355 +1,410 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grain Monitoring — Kolman Grains</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IoT grain monitoring systems | Kolman Grains</title>
+  <meta name="description" content="Temperature, moisture and CO2 monitoring for silos, warehouses and bag stores, with wireless sensors, a cloud dashboard and alerts.">
+  <!-- @meta -->
+  <link rel="canonical" href="https://kolmangrains.netlify.app/pages/grain-monitoring">
+  <meta name="theme-color" content="#0D1B0F">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kolman Grains">
+  <meta property="og:title" content="IoT grain monitoring systems | Kolman Grains">
+  <meta property="og:description" content="Temperature, moisture and CO2 monitoring for silos, warehouses and bag stores, with wireless sensors, a cloud dashboard and alerts.">
+  <meta property="og:url" content="https://kolmangrains.netlify.app/pages/grain-monitoring">
+  <meta property="og:image" content="https://kolmangrains.netlify.app/images/social-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kolman Grains: maize bags stacked in a store">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <!-- /@meta -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://kolmangrains.netlify.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Grain Monitoring",
+      "item": "https://kolmangrains.netlify.app/pages/grain-monitoring"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="../index.html" class="nav-logo">
-      <span class="logo-icon">KG</span>
-      <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="../index.html">
+      <span class="logo__mark" aria-hidden="true">KG</span>
+      <span class="logo__text">KOLMAN <span>GRAINS</span></span><span class="visually-hidden"> home</span>
     </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="../index.html">Home</a></li>
-      <li class="has-dropdown">
-        <a href="#" class="active">Products <span class="arrow">&#9662;</span></a>
-        <div class="dropdown dropdown-wide">
-          <div class="dropdown-highlight"><img src="../images/nav-products.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
-          <div class="dropdown-col">
-            <h4>Grain Storage</h4>
-            <a href="grain-storage.html">Hermetic Bags</a>
-            <a href="grain-storage.html">Indoor Storage</a>
-            <a href="grain-storage.html">Outdoor Storage</a>
-            <a href="grain-storage.html">Container Liners</a>
-            <a href="grain-storage.html">Bag Farm System</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__icon" aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="../index.html">Home</a></li>
+        <li class="nav__item nav__item--mega">
+          <button class="nav__link nav__toggle is-current" type="button" aria-expanded="false" aria-controls="nav-products">Products <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-products">
+            <div class="container mega">
+              <div class="mega__media">
+                <img src="../images/maize-sacks-stacked-480.webp" width="480" height="319" alt="" loading="lazy" decoding="async">
+                <p>Not sure where to start? <a href="../pages/contact.html?about=Technical+advice">Ask for technical advice</a>.</p>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-storage.html">Grain Storage</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-storage.html#hermetic-bags">Hermetic bags</a></li>
+                  <li><a href="../pages/grain-storage.html#indoor-storage">Indoor storage</a></li>
+                  <li><a href="../pages/grain-storage.html#outdoor-storage">Outdoor storage</a></li>
+                  <li><a href="../pages/grain-storage.html#container-liners">Container liners</a></li>
+                  <li><a href="../pages/grain-storage.html#bag-farm">Bag farm system</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-monitoring.html" aria-current="page">Grain Monitoring</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-monitoring.html#sensor-systems">IoT sensor systems</a></li>
+                  <li><a href="../pages/grain-monitoring.html#wireless">Wireless sensors</a></li>
+                  <li><a href="../pages/grain-monitoring.html#dashboard">Monitoring dashboard</a></li>
+                  <li><a href="../pages/grain-monitoring.html#alerts">Real-time alerts</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-analysers.html">Grain Analysers</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-analysers.html#oxygen-analysers">Oxygen analysers</a></li>
+                  <li><a href="../pages/grain-analysers.html#moisture-meters">Moisture meters</a></li>
+                  <li><a href="../pages/grain-analysers.html#rice-quality-kits">Rice quality kits</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-drying.html">Grain Drying</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-drying.html#collapsible-dryers">Collapsible dryers</a></li>
+                  <li><a href="../pages/grain-drying.html#bubble-dryers">Bubble dryers</a></li>
+                  <li><a href="../pages/grain-drying.html#solar-electric">Solar and electric drying</a></li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <div class="dropdown-col">
-            <h4>Grain Monitoring</h4>
-            <a href="grain-monitoring.html">IoT Sensor Systems</a>
-            <a href="grain-monitoring.html">Dashboard Interface</a>
-            <a href="grain-monitoring.html">Real-Time Alerts</a>
-            <a href="grain-monitoring.html">Wireless Sensor Spear</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="../pages/learn.html">Learn</a>
+          <button class="nav__toggle nav__toggle--icon" type="button" aria-expanded="false" aria-controls="nav-learn" aria-label="Learn submenu"><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-learn">
+            <ul>
+              <li><a href="../pages/learn.html?type=article">Articles</a></li>
+              <li><a href="../pages/learn.html?type=guide">Technical guides</a></li>
+              <li><a href="../pages/learn.html?type=case-study">Case studies</a></li>
+              <li><a href="../pages/learn.html?type=story">Field stories</a></li>
+              <li><a href="../pages/learn.html#reference-library">Reference library</a></li>
+            </ul>
           </div>
-          <div class="dropdown-col">
-            <h4>Grain Analysers</h4>
-            <a href="grain-analysers.html">O2 Analysers</a>
-            <a href="grain-analysers.html">Moisture Meters</a>
-            <a href="grain-analysers.html">Rice Quality Kits</a>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="../pages/about.html">About Us</a>
+          <button class="nav__toggle nav__toggle--icon" type="button" aria-expanded="false" aria-controls="nav-about" aria-label="About Us submenu"><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-about">
+            <ul>
+              <li><a href="../pages/about.html#who">Who we are</a></li>
+              <li><a href="../pages/about.html#mission">Mission and vision</a></li>
+              <li><a href="../pages/about.html#capabilities">Engineering capabilities</a></li>
+              <li><a href="../pages/about.html#credentials">Credentials</a></li>
+              <li><a href="../pages/contact.html#faq">Questions and answers</a></li>
+            </ul>
           </div>
-          <div class="dropdown-col">
-            <h4>Grain Drying</h4>
-            <a href="grain-drying.html">Collapsible Dryer Case</a>
-            <a href="grain-drying.html">Bubble Dryer</a>
-          </div>
-        </div>
-      </li>
-      <li class="has-dropdown">
-        <a href="learn.html">Learn <span class="arrow">&#9662;</span></a>
-        <div class="dropdown dropdown-wide">
-          <div class="dropdown-highlight"><img src="../images/nav-learn.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
-          <div class="dropdown-col">
-            <h4>Blogs &amp; Articles</h4>
-            <a href="learn.html">Grain Storage</a>
-            <a href="learn.html">Grain Monitoring</a>
-            <a href="learn.html">Grain Analysers</a>
-            <strong class="nav-section-label">Stories from the Field</strong>
-            <strong class="nav-section-label">Press Releases</strong>
-          </div>
-          <div class="dropdown-col">
-            <h4>Pillar Pages</h4>
-            <a href="learn.html">Post-Harvest Management</a>
-            <a href="learn.html">Hermetic Technology</a>
-            <a href="sustainability.html">Sustainability</a>
-            <a href="learn.html">Climate-Smart Agriculture</a>
-          </div>
-          <div class="dropdown-col">
-            <h4>Libraries</h4>
-            <a href="learn.html">Resources</a>
-            <a href="learn.html">Educational Media</a>
-            <a href="learn.html">Impact Report 2025</a>
-            <a href="learn.html">Product Videos &amp; Manual</a>
-          </div>
-        </div>
-      </li>
-      <li class="has-dropdown">
-        <a href="about.html">About Us <span class="arrow">&#9662;</span></a>
-        <div class="dropdown dropdown-wide">
-          <div class="dropdown-highlight"><img src="../images/nav-about.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div>
-          <div class="dropdown-col">
-            <h4>Company</h4>
-            <a href="about.html">Who We Are</a>
-            <a href="about.html">Testimonials</a>
-            <a href="sustainability.html">Sustainability</a>
-          </div>
-          <div class="dropdown-col">
-            <h4>Our People</h4>
-            <a href="about.html">Founder's Story</a>
-            <a href="about.html">Board of Directors</a>
-            <a href="about.html">Senior Management</a>
-          </div>
-          <div class="dropdown-col">
-            <h4>Highlights</h4>
-            <a href="about.html">Certifications</a>
-            <a href="about.html">Careers</a>
-            <a href="learn.html">Press Releases</a>
-          </div>
-          <div class="dropdown-col">
-            <h4>Contact</h4>
-            <a href="contact.html">Contact Us</a>
-          </div>
-        </div>
-      </li>
-      <li><a href="sustainability.html">Sustainability</a></li>
-    </ul>
-    <div class="nav-right">
-      <span class="lang-toggle">EN</span>
-      <a href="contact.html" class="btn-inquire">Inquire</a>
-    </div>
-    <button class="hamburger" id="hamburger">&#9776;</button>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="../pages/sustainability.html">Sustainability</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta" href="../pages/contact.html">Contact / Inquire</a>
+    </nav>
   </div>
-</nav>
+</header>
+<!-- /@header -->
 
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="container page-hero-content">
-    <p class="eyebrow">Grain Monitoring</p>
-    <h1>Know Your Grain.<br />Always. Anywhere.</h1>
-    <p>Real-time IoT sensor systems that track temperature, moisture, and CO₂ inside every silo and storage unit — delivering actionable alerts before losses occur.</p>
+<main id="main" tabindex="-1">
+<section class="page-hero page-hero--media">
+  <div class="page-hero__body">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li aria-current="page">Grain Monitoring</li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <h1>Know what your grain is doing</h1>
+      <p class="lede">Sensors, wireless links and a dashboard that show how grain is changing in store, while there is still time to act.</p>
+      <div class="btn-row">
+        <a class="btn btn--accent" href="contact.html?interest=Grain+monitoring&amp;about=Request+a+demo">Request a demo</a><a class="btn btn--ghost" href="#dashboard">See the dashboard</a>
+      </div>
+    </div>
+  </div>
+  <div class="page-hero__media">
+    <img src="../images/silo-complex-field-960.webp" srcset="../images/silo-complex-field-480.webp 480w, ../images/silo-complex-field-960.webp 960w, ../images/silo-complex-field-1600.webp 1600w" sizes="(min-width: 900px) 42vw, 100vw" width="1600" height="960" alt="A complex of steel grain silos beyond a green crop field" fetchpriority="high" decoding="async">
   </div>
 </section>
 
-<!-- WAVE -->
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
-  </svg>
-</div>
-
-<!-- DASHBOARD MOCK -->
-<section class="monitoring-ui">
+<section class="section" id="sensor-systems">
   <div class="container">
-    <h2>Live <span class="green">Monitoring Dashboard</span></h2>
-    <p style="color:var(--text-mid);margin-bottom:2rem;font-size:.97rem">A preview of the Kolman Grains cloud dashboard — giving you full visibility of grain conditions across all your storage units in real time.</p>
-    <div class="dashboard-mock">
-      <div class="dash-header">
-        <h3>📊 Kolman Monitor — Nairobi Warehouse Complex</h3>
-        <div class="dash-status">
-          <span class="status-chip"><span class="status-dot green-dot"></span> 4 Units Online</span>
-          <span class="status-chip"><span class="status-dot orange-dot"></span> 1 Alert</span>
-        </div>
-      </div>
-      <div class="dash-metrics">
-        <div class="metric-card">
-          <div class="metric-label">Avg. Temperature — Silo A</div>
-          <div class="metric-value">23.4</div>
-          <div class="metric-unit">°C — Normal Range</div>
-        </div>
-        <div class="metric-card alert">
-          <div class="metric-label">Moisture Level — Silo B ⚠️</div>
-          <div class="metric-value">16.2</div>
-          <div class="metric-unit">% — Above Threshold</div>
-        </div>
-        <div class="metric-card">
-          <div class="metric-label">CO₂ Concentration — Silo A</div>
-          <div class="metric-value">0.8</div>
-          <div class="metric-unit">% — Hermetic Seal Active</div>
-        </div>
-      </div>
-      <div style="color:rgba(255,255,255,.4);font-size:.78rem;border-top:1px solid rgba(255,255,255,.08);padding-top:1rem">
-        Last synced: Today at 14:32 EAT &nbsp;|&nbsp; 5 sensor nodes active &nbsp;|&nbsp; Next sync in 28 min
-      </div>
+    <div class="section-head">
+      <h2>How a sensor system fits a store</h2>
+      <p>Spoilage begins in one place and spreads. The aim is to have enough eyes in the grain to catch it where it starts.</p>
+    </div>
+    <div class="split split--top">
+      <div class="diagram"><svg viewBox="0 0 520 440" role="img" aria-label="Cross-section of a silo showing sensor cables in the grain, a CO2 sensor under the roof, and a gateway outside">
+        <path d="M70 130 200 50 330 130Z" fill="#fff" stroke="#1A5C2B" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M70 130H330V400H70Z" fill="#fff" stroke="#1A5C2B" stroke-width="4"/>
+        <path d="M72 206Q200 150 328 206V398H72Z" fill="#E9C46A" fill-opacity=".55"/>
+        <circle cx="252" cy="318" r="42" fill="#E87722" fill-opacity=".3"/><circle cx="252" cy="318" r="21" fill="#E87722" fill-opacity=".55"/>
+        <path d="M125 100V380M200 56V380M275 100V380" stroke="#1A5C2B" stroke-width="3"/>
+        <g fill="#1A5C2B"><circle cx="125" cy="220" r="6"/><circle cx="125" cy="270" r="6"/><circle cx="125" cy="320" r="6"/><circle cx="125" cy="370" r="6"/><circle cx="200" cy="220" r="6"/><circle cx="200" cy="270" r="6"/><circle cx="200" cy="320" r="6"/><circle cx="200" cy="370" r="6"/><circle cx="275" cy="220" r="6"/><circle cx="275" cy="270" r="6"/><circle cx="275" cy="320" r="6"/><circle cx="275" cy="370" r="6"/></g>
+        <rect x="218" y="118" width="34" height="22" rx="4" fill="#A84B08"/>
+        <path d="M345 128Q392 128 410 200" fill="none" stroke="#1A5C2B" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+        <rect x="388" y="214" width="66" height="46" rx="6" fill="#1A5C2B"/><path d="M421 214V190" stroke="#1A5C2B" stroke-width="4"/>
+        <g><circle cx="98" cy="245" r="15" fill="#0D1B0F"/><text x="98" y="251" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">1</text></g><g><circle cx="274" cy="129" r="15" fill="#0D1B0F"/><text x="274" y="135" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">2</text></g><g><circle cx="252" cy="362" r="15" fill="#0D1B0F"/><text x="252" y="368" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">3</text></g><g><circle cx="421" cy="286" r="15" fill="#0D1B0F"/><text x="421" y="292" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">4</text></g>
+      </svg></div>
+      <ol class="steps">
+        <li><strong>Sensor cables.</strong> Hung through the grain, with readings at several depths, to build a picture from floor to surface.</li>
+        <li><strong>Headspace CO<sub>2</sub> sensor.</strong> Picks up the gas given off by mould and insects anywhere in the bulk.</li>
+        <li><strong>The hot spot.</strong> A pocket of spoiling grain. Because grain insulates so well, a cable has to be close to it to feel the heat.</li>
+        <li><strong>Gateway.</strong> Collects readings and passes them to the dashboard, by cable or by radio.</li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- PRODUCTS -->
-<section class="products-section" style="background:var(--grey)">
+<section class="section section--grey">
   <div class="container">
-    <div class="section-header">
-      <h2>Monitoring <span class="green">Systems &amp; Hardware</span></h2>
-      <p>From intelligent grain bin systems to handheld devices and wireless spears — Kolman offers the full spectrum of grain monitoring hardware for every scale of operation.</p>
-    </div>
-    <div class="products-grid">
-      <div class="product-card">
-        <div class="product-card-img">🧠</div>
-        <div class="product-card-body">
-          <h3>TMS6000 — Intelligent Grain Monitoring</h3>
-          <p>Our flagship grain bin monitoring system with multi-point temperature and moisture cables, headspace CO₂ sensing, and full cloud integration via the Kolman Manager platform.</p>
-          <a href="#" class="btn-outline-green">View Specs</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-card-img">📶</div>
-        <div class="product-card-body">
-          <h3>TMS6000 Link — Wireless Monitoring</h3>
-          <p>The wireless variant of our TMS6000 system — eliminating cabling complexity for large silo installations. LoRaWAN connectivity with up to 10 km range in open environments.</p>
-          <a href="#" class="btn-outline-green">View Specs</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-card-img">📱</div>
-        <div class="product-card-body">
-          <h3>TMS2000 — Handheld Grain Monitoring</h3>
-          <p>A portable handheld unit for spot-checking temperature and moisture levels across bags, bins, and bulk storage — ideal for field agents and collection points.</p>
-          <a href="#" class="btn-outline-green">View Specs</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-card-img">🌡️</div>
-        <div class="product-card-body">
-          <h3>Temperature Sensor Cable</h3>
-          <p>Multi-point temperature sensor cables designed for vertical insertion into grain bulk — providing a complete thermal profile from top to bottom of any storage unit.</p>
-          <a href="#" class="btn-outline-green">View Specs</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-card-img">💧</div>
-        <div class="product-card-body">
-          <h3>Moisture Sensor Cable</h3>
-          <p>High-accuracy moisture sensor cables calibrated for maize, wheat, rice, and sorghum — providing real-time moisture readings at multiple depths within the grain mass.</p>
-          <a href="#" class="btn-outline-green">View Specs</a>
-        </div>
-      </div>
-      <div class="product-card">
-        <div class="product-card-img">☁️</div>
-        <div class="product-card-body">
-          <h3>Kolman Manager Software</h3>
-          <p>Cloud-based monitoring dashboard with real-time alerts, historical trend analysis, multi-site management, and mobile app access — available on web, iOS, and Android.</p>
-          <a href="#" class="btn-outline-green">View Platform</a>
-        </div>
-      </div>
+    <div class="section-head"><h2>Three readings, one story</h2><p>Each measurement answers a different question. Together they tell you whether to leave the grain, aerate it or move it.</p></div>
+    <div class="columns columns--3">
+      <div id="temperature"><h3>Temperature</h3><p>Shows heating from insects or mould, and the difference between the warm core and the cool edge that drives moisture through a store.</p></div>
+      <div id="moisture"><h3>Moisture</h3><p>Tells you whether grain is dry enough to keep. A rising value points to a leak, condensation or grain that went in too wet.</p></div>
+      <div id="co2"><h3>CO<sub>2</sub></h3><p>Rises when something in the grain is breathing. Purdue University field tests found it revealed spoilage earlier than temperature cables did. <a href="articles/co2-hot-spot-study.html">Read the study summary</a>.</p></div>
     </div>
   </div>
 </section>
 
-<!-- INFO SECTION -->
-<section class="info-section">
+<section class="section" id="wireless">
+  <div class="container split">
+    <div><figure>
+          <div class="media media--landscape"><img src="../images/sensor-board-960.webp" srcset="../images/sensor-board-480.webp 480w, ../images/sensor-board-960.webp 960w, ../images/sensor-board-1600.webp 1600w" sizes="(min-width: 900px) 46vw, 92vw" width="1600" height="778" alt="A small circuit board with a coiled antenna, used as a wireless sensor node" loading="lazy" decoding="async"></div>
+          <figcaption>A low-power radio sensor node. Shown to illustrate the technology, not as a Kolman Grains product.</figcaption>
+        </figure></div>
+    <div class="stack">
+      <h2>Wireless where cable is impractical</h2>
+      <p>Bag stacks move, flat stores have no roof structure to hang cables from, and some sites have no mains power. Battery-powered wireless sensors and probe spears suit all three.</p>
+      <ul class="ticks">
+        <li>Probe spears pushed into bags or flat heaps</li>
+        <li>Low-power radio back to one gateway on site</li>
+        <li>Handheld readers for spot checks between rounds</li>
+      </ul>
+      <p class="note">Radio range, battery life and network coverage depend on the site, so we confirm them during a survey.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="dashboard">
+  <div class="container split split--wide-last">
+    <div class="stack">
+      <h2>One dashboard for every store</h2>
+      <p>A cloud platform brings readings from all your sites together, so a manager can compare stores and look back over a season.</p>
+      <ul class="ticks">
+        <li>Current readings and trends by store</li>
+        <li>History to support quality and stock records</li>
+        <li>Access for the people who need it, wherever they are</li>
+      </ul>
+      <a class="btn btn--accent" href="contact.html?interest=Grain+monitoring&amp;about=Request+a+demo">Request a demo</a>
+    </div>
+    <div><div class="monitor">
+      <div class="monitor__bar"><strong>Grain store overview</strong><span class="monitor__sample">Sample data, not a live system</span></div>
+      <div class="tabs" data-tabs>
+      <div class="tabs__list" role="tablist" aria-label="Sample storage units">
+        <button class="tabs__tab" type="button" role="tab" id="tab-unit-a" aria-controls="unit-a" aria-selected="true">Store A</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-unit-b" aria-controls="unit-b" aria-selected="false" tabindex="-1">Store B</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-unit-c" aria-controls="unit-c" aria-selected="false" tabindex="-1">Store C</button>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="unit-a" aria-labelledby="tab-unit-a" tabindex="0">
+        <div class="monitor__panel">
+          <dl class="monitor__readings">
+            <div class="reading"><dt>Grain temperature</dt><dd>23.4 <small>&deg;C</small></dd></div>
+            <div class="reading"><dt>Moisture content</dt><dd>12.8 <small>%</small></dd></div>
+            <div class="reading"><dt>CO<sub>2</sub> in headspace</dt><dd>520 <small>ppm</small></dd></div>
+          </dl>
+          <div class="monitor__chart">
+            <svg viewBox="0 0 600 130" role="img" aria-label="Sample seven-day temperature trend for Store A: steady">
+              <path d="M0 32H600M0 70H600M0 108H600" stroke="#fff" stroke-opacity=".14"/>
+              <polyline points="0,72 100,70 200,74 300,71 400,73 500,70 600,72" fill="none" stroke="#8FD19E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="monitor__status"><strong>Stable.</strong> No action needed.</p>
+        </div>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="unit-b" aria-labelledby="tab-unit-b" tabindex="0" hidden>
+        <div class="monitor__panel">
+          <dl class="monitor__readings">
+            <div class="reading"><dt>Grain temperature</dt><dd>24.1 <small>&deg;C</small></dd></div>
+            <div class="reading reading--alert"><dt>Moisture content</dt><dd>15.2 <small>%</small></dd></div>
+            <div class="reading"><dt>CO<sub>2</sub> in headspace</dt><dd>690 <small>ppm</small></dd></div>
+          </dl>
+          <div class="monitor__chart">
+            <svg viewBox="0 0 600 130" role="img" aria-label="Sample seven-day temperature trend for Store B: rising slightly">
+              <path d="M0 32H600M0 70H600M0 108H600" stroke="#fff" stroke-opacity=".14"/>
+              <polyline points="0,76 100,74 200,72 300,68 400,64 500,62 600,58" fill="none" stroke="#FF9A4D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="monitor__status"><strong>Moisture above target.</strong> Check the grain and consider drying before it stays in store.</p>
+        </div>
+      </div>
+      <div class="tabs__panel" role="tabpanel" id="unit-c" aria-labelledby="tab-unit-c" tabindex="0" hidden>
+        <div class="monitor__panel">
+          <dl class="monitor__readings">
+            <div class="reading"><dt>Grain temperature</dt><dd>31.8 <small>&deg;C</small></dd></div>
+            <div class="reading"><dt>Moisture content</dt><dd>13.4 <small>%</small></dd></div>
+            <div class="reading reading--alert"><dt>CO<sub>2</sub> in headspace</dt><dd>1,900 <small>ppm</small></dd></div>
+          </dl>
+          <div class="monitor__chart">
+            <svg viewBox="0 0 600 130" role="img" aria-label="Sample seven-day temperature trend for Store C: rising sharply">
+              <path d="M0 32H600M0 70H600M0 108H600" stroke="#fff" stroke-opacity=".14"/>
+              <polyline points="0,96 100,92 200,88 300,76 400,58 500,38 600,20" fill="none" stroke="#FF9A4D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="monitor__status"><strong>CO<sub>2</sub> and temperature rising together.</strong> Inspect now: this pattern can mean an active hot spot.</p>
+        </div>
+      </div>
+    </div>
+    </div><p class="note spaced">This panel illustrates the idea. Ask for a demo to see the current platform.</p></div>
+  </div>
+</section>
+
+<section class="section" id="alerts">
   <div class="container">
-    <div class="info-grid">
-      <div class="info-text">
-        <span class="label-tag">Why Monitor?</span>
-        <h2>Catch Problems <span class="green">Before They Cost You</span></h2>
-        <p>Most grain storage losses are preventable — if you know about them early enough. A single temperature spike, undetected moisture pocket, or broken seal can wipe out months of stored value. Kolman's monitoring systems give you eyes inside every unit, 24/7.</p>
-        <ul class="info-list">
-          <li>Real-time alerts via SMS and mobile app</li>
-          <li>Multi-point sensing — no blind spots</li>
-          <li>Historical data for insurance and compliance</li>
-          <li>Wireless options — no costly cabling</li>
-          <li>Integrates with aeration and ventilation controls</li>
-          <li>Scales from a single silo to a national network</li>
+    <div class="section-head">
+      <h2>Alerts that lead to action</h2>
+      <p>An alert is only useful if someone knows what to do next. We set limits around your crop, climate and storage period, then agree who is told and what they check. Alert channels are confirmed with you when the system is specified.</p>
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Typical alerts and responses">
+      <table class="table">
+        <thead><tr><th scope="col">What the system sees</th><th scope="col">What it may mean</th><th scope="col">Sensible first check</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">One sensor warming, others steady</th><td>A local hot spot</td><td>Probe and sample around that sensor</td></tr>
+          <tr><th scope="row">CO<sub>2</sub> climbing</th><td>Mould or insect activity in the bulk</td><td>Compare with temperature, then sample</td></tr>
+          <tr><th scope="row">Moisture rising near a wall or roof</th><td>A leak or condensation</td><td>Inspect the structure before the grain</td></tr>
+          <tr><th scope="row">A sensor stops reporting</th><td>Battery, damage or lost signal</td><td>Check the hardware, take a manual reading</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section--grey">
+  <div class="container">
+    <div class="section-head"><h2>Where it is used</h2></div>
+    <div class="columns columns--4">
+      <div><h3>Silos</h3><p>Fixed cables and headspace gas sensing for bulk grain.</p></div>
+      <div><h3>Warehouses</h3><p>Wireless probes in stacks that are built and taken down.</p></div>
+      <div><h3>Hermetic stores</h3><p>Checks that a seal is holding without breaking it.</p></div>
+      <div><h3>Networks of sites</h3><p>One view of many stores for cooperatives and reserves.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--plain" id="specifications">
+  <div class="container">
+    <div class="section-head">
+      <h2>Specifications</h2>
+      <p>We publish figures only once they are confirmed. Items marked below are awaiting confirmation from Kolman Grains, so ask for the current data sheet before you design around a number.</p>
+    </div>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Specification status table">
+      <table class="table">
+        <thead><tr><th scope="col">Product</th><th scope="col">Used for</th><th scope="col">What we need to size it</th><th scope="col">Published figures</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Fixed cable system</th><td>Silos and bulk stores</td><td>Silo dimensions, crop, power on site</td><td><span class="status">Awaiting confirmation</span></td></tr>
+          <tr><th scope="row">Wireless sensors and spears</th><td>Bag stacks and flat stores</td><td>Stack layout, distance to gateway</td><td><span class="status">Awaiting confirmation</span></td></tr>
+          <tr><th scope="row">Handheld reader</th><td>Spot checks</td><td>Crops handled, number of users</td><td><span class="status">Awaiting confirmation</span></td></tr>
+          <tr><th scope="row">CO<sub>2</sub> sensing</th><td>Early warning in enclosed stores</td><td>Headspace volume, ventilation</td><td><span class="status">Awaiting confirmation</span></td></tr>
+          <tr><th scope="row">Dashboard and alerts</th><td>All of the above</td><td>Number of sites and users, connectivity</td><td><span class="status">Awaiting confirmation</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="btn-row"><a class="btn btn--outline" href="contact.html?interest=Grain+monitoring&amp;about=Request+a+data+sheet">Request a data sheet</a></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container cta__inner">
+    <h2>See it with your own stores in mind</h2>
+    <div>
+      <p class="lede">Book a demonstration and bring your store layout. We will talk through where sensors would go and why.</p>
+      <div class="btn-row">
+        <a class="btn btn--accent" href="contact.html?interest=Grain+monitoring&amp;about=Request+a+demo">Request a demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- @footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="logo" href="../index.html">
+          <span class="logo__mark" aria-hidden="true">KG</span>
+          <span class="logo__text">KOLMAN <span>GRAINS</span></span><span class="visually-hidden"> home</span>
+        </a>
+        <p>Grain drying, analysis, storage and monitoring, engineered for African harvests.</p>
+        <a class="btn btn--accent" href="../pages/contact.html">Send an enquiry</a>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="../pages/grain-storage.html">Grain Storage</a></li>
+          <li><a href="../pages/grain-monitoring.html">Grain Monitoring</a></li>
+          <li><a href="../pages/grain-analysers.html">Grain Analysers</a></li>
+          <li><a href="../pages/grain-drying.html">Grain Drying</a></li>
         </ul>
       </div>
-      <div class="info-visual">📡</div>
-    </div>
-  </div>
-</section>
-
-<!-- SPECS TABLE -->
-<section class="specs-section">
-  <div class="container">
-    <h2>System <span class="green">Specifications</span></h2>
-    <table class="specs-table">
-      <thead>
-        <tr>
-          <th>System</th>
-          <th>Sensors</th>
-          <th>Connectivity</th>
-          <th>Range</th>
-          <th>Best For</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>TMS6000</td>
-          <td>Temp, Moisture, CO₂, Headspace</td>
-          <td>Ethernet / 4G</td>
-          <td>Up to 50 cables/unit</td>
-          <td>Large silos &amp; warehouses</td>
-        </tr>
-        <tr>
-          <td>TMS6000 Link</td>
-          <td>Temp, Moisture, CO₂</td>
-          <td>LoRaWAN wireless</td>
-          <td>Up to 10 km</td>
-          <td>Remote &amp; off-grid sites</td>
-        </tr>
-        <tr>
-          <td>TMS2000</td>
-          <td>Temp, Moisture</td>
-          <td>Bluetooth + USB sync</td>
-          <td>Handheld — point check</td>
-          <td>Field agents &amp; spot checks</td>
-        </tr>
-        <tr>
-          <td>Wireless Sensor Spear</td>
-          <td>Temp, Moisture</td>
-          <td>Bluetooth Low Energy</td>
-          <td>30 m</td>
-          <td>Bag farms &amp; flat storage</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta-banner">
-  <div class="container">
-    <h2>See Your Grain. In Real Time.</h2>
-    <p>Request a demo of the Kolman monitoring platform or speak to our team about deploying sensors across your storage network.</p>
-    <a href="mailto:info@kolmangrains.com" class="btn-white">Request a Demo</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <span class="logo-icon">KG</span>
-        <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../pages/sustainability.html">Sustainability</a></li>
+          <li><a href="../pages/learn.html">Learn</a></li>
+        </ul>
       </div>
-      <p>Protecting Africa's harvest through innovative grain storage, monitoring, analysis, and drying solutions.</p>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="../pages/contact.html">Contact Us</a></li>
+          <li><a href="../pages/contact.html#faq">FAQs</a></li>
+          <li><a href="../pages/privacy.html">Website privacy</a></li>
+          <li><a href="../pages/image-credits.html">Image credits</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-col">
-      <h4>Company</h4>
-      <a href="#">About Us</a>
-      <a href="#">Articles</a>
-      <a href="#">Press Release</a>
+    <div class="site-footer__base">
+      <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
+      <p>Photographs are illustrative and do not show Kolman Grains installations.</p>
     </div>
-    <div class="footer-col">
-      <h4>Solutions</h4>
-      <a href="grain-storage.html">Grain Storage</a>
-      <a href="grain-monitoring.html">Grain Monitoring</a>
-      <a href="grain-analysers.html">Grain Analysers</a>
-      <a href="grain-drying.html">Grain Drying</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Help</h4>
-      <a href="#">Contact Us</a>
-      <a href="#">Privacy Policy</a>
-      <a href="#">FAQs</a>
-    </div>
-    <div class="footer-col footer-newsletter">
-      <h4>Connect with Us!</h4>
-      <input type="email" placeholder="Email" />
-      <input type="text" placeholder="First Name" />
-      <button class="btn-primary" style="width:100%;margin-top:.5rem;cursor:pointer">Submit</button>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="../js/main.js"></script>
+<!-- /@footer -->
 </body>
 </html>

@@ -1,266 +1,341 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Learn — Kolman Grains</title>
-  <meta name="description" content="Articles, case studies, and educational resources on grain storage, post-harvest management, hermetic technology, and food security in Africa." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge centre: grain storage and quality | Kolman Grains</title>
+  <meta name="description" content="Articles, technical guides, published case studies and field stories on grain drying, storage, monitoring, quality and post-harvest management.">
+  <!-- @meta -->
+  <link rel="canonical" href="https://kolmangrains.netlify.app/pages/learn">
+  <meta name="theme-color" content="#0D1B0F">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kolman Grains">
+  <meta property="og:title" content="Knowledge centre: grain storage and quality | Kolman Grains">
+  <meta property="og:description" content="Articles, technical guides, published case studies and field stories on grain drying, storage, monitoring, quality and post-harvest management.">
+  <meta property="og:url" content="https://kolmangrains.netlify.app/pages/learn">
+  <meta property="og:image" content="https://kolmangrains.netlify.app/images/social-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kolman Grains: maize bags stacked in a store">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="../fonts/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+  <!-- /@meta -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://kolmangrains.netlify.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Learn",
+      "item": "https://kolmangrains.netlify.app/pages/learn"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-
-<!-- NAVBAR -->
-<nav class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="../index.html" class="nav-logo">
-      <span class="logo-icon">KG</span>
-      <span class="logo-text">KOLMAN<span>GRAINS</span></span>
+<!-- @header -->
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="../index.html">
+      <span class="logo__mark" aria-hidden="true">KG</span>
+      <span class="logo__text">KOLMAN <span>GRAINS</span></span><span class="visually-hidden"> home</span>
     </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="../index.html">Home</a></li>
-      <li class="has-dropdown"><a href="#">Products <span class="arrow">&#9662;</span></a><div class="dropdown dropdown-wide"><div class="dropdown-highlight"><img src="../images/nav-products.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div><div class="dropdown-col"><h4>Grain Storage</h4><a href="grain-storage.html">Hermetic Bags</a><a href="grain-storage.html">Indoor Storage</a><a href="grain-storage.html">Outdoor Storage</a><a href="grain-storage.html">Container Liners</a><a href="grain-storage.html">Bag Farm System</a></div><div class="dropdown-col"><h4>Grain Monitoring</h4><a href="grain-monitoring.html">IoT Sensor Systems</a><a href="grain-monitoring.html">Dashboard Interface</a><a href="grain-monitoring.html">Real-Time Alerts</a><a href="grain-monitoring.html">Wireless Sensor Spear</a></div><div class="dropdown-col"><h4>Grain Analysers</h4><a href="grain-analysers.html">O2 Analysers</a><a href="grain-analysers.html">Moisture Meters</a><a href="grain-analysers.html">Rice Quality Kits</a></div><div class="dropdown-col"><h4>Grain Drying</h4><a href="grain-drying.html">Collapsible Dryer Case</a><a href="grain-drying.html">Bubble Dryer</a></div></div></li>
-      <li class="has-dropdown"><a href="learn.html" class="active">Learn <span class="arrow">&#9662;</span></a><div class="dropdown dropdown-wide"><div class="dropdown-highlight"><img src="../images/nav-learn.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div><div class="dropdown-col"><h4>Blogs &amp; Articles</h4><a href="learn.html">Grain Storage</a><a href="learn.html">Grain Monitoring</a><a href="learn.html">Grain Analysers</a><strong class="nav-section-label">Stories from the Field</strong><strong class="nav-section-label">Press Releases</strong></div><div class="dropdown-col"><h4>Pillar Pages</h4><a href="learn.html">Post-Harvest Management</a><a href="learn.html">Hermetic Technology</a><a href="sustainability.html">Sustainability</a><a href="learn.html">Climate-Smart Agriculture</a></div><div class="dropdown-col"><h4>Libraries</h4><a href="learn.html">Resources</a><a href="learn.html">Educational Media</a><a href="learn.html">Impact Report 2025</a><a href="learn.html">Product Videos &amp; Manual</a></div></div></li>
-      <li class="has-dropdown"><a href="about.html">About Us <span class="arrow">&#9662;</span></a><div class="dropdown dropdown-wide"><div class="dropdown-highlight"><img src="../images/nav-about.jpg" alt="" onerror="this.style.display='none'" /><span class="dropdown-hl-label">Highlight</span></div><div class="dropdown-col"><h4>Company</h4><a href="about.html">Who We Are</a><a href="about.html">Testimonials</a><a href="sustainability.html">Sustainability</a></div><div class="dropdown-col"><h4>Our People</h4><a href="about.html">Founder's Story</a><a href="about.html">Board of Directors</a><a href="about.html">Senior Management</a></div><div class="dropdown-col"><h4>Highlights</h4><a href="about.html">Certifications</a><a href="about.html">Careers</a><a href="learn.html">Press Releases</a></div><div class="dropdown-col"><h4>Contact</h4><a href="contact.html">Contact Us</a></div></div></li>
-      <li><a href="sustainability.html">Sustainability</a></li>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-btn__icon" aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="../index.html">Home</a></li>
+        <li class="nav__item nav__item--mega">
+          <button class="nav__link nav__toggle" type="button" aria-expanded="false" aria-controls="nav-products">Products <svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-products">
+            <div class="container mega">
+              <div class="mega__media">
+                <img src="../images/maize-sacks-stacked-480.webp" width="480" height="319" alt="" loading="lazy" decoding="async">
+                <p>Not sure where to start? <a href="../pages/contact.html?about=Technical+advice">Ask for technical advice</a>.</p>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-storage.html">Grain Storage</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-storage.html#hermetic-bags">Hermetic bags</a></li>
+                  <li><a href="../pages/grain-storage.html#indoor-storage">Indoor storage</a></li>
+                  <li><a href="../pages/grain-storage.html#outdoor-storage">Outdoor storage</a></li>
+                  <li><a href="../pages/grain-storage.html#container-liners">Container liners</a></li>
+                  <li><a href="../pages/grain-storage.html#bag-farm">Bag farm system</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-monitoring.html">Grain Monitoring</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-monitoring.html#sensor-systems">IoT sensor systems</a></li>
+                  <li><a href="../pages/grain-monitoring.html#wireless">Wireless sensors</a></li>
+                  <li><a href="../pages/grain-monitoring.html#dashboard">Monitoring dashboard</a></li>
+                  <li><a href="../pages/grain-monitoring.html#alerts">Real-time alerts</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-analysers.html">Grain Analysers</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-analysers.html#oxygen-analysers">Oxygen analysers</a></li>
+                  <li><a href="../pages/grain-analysers.html#moisture-meters">Moisture meters</a></li>
+                  <li><a href="../pages/grain-analysers.html#rice-quality-kits">Rice quality kits</a></li>
+                </ul>
+              </div>
+              <div>
+                <h3><a href="../pages/grain-drying.html">Grain Drying</a></h3>
+                <ul>
+                  <li><a href="../pages/grain-drying.html#collapsible-dryers">Collapsible dryers</a></li>
+                  <li><a href="../pages/grain-drying.html#bubble-dryers">Bubble dryers</a></li>
+                  <li><a href="../pages/grain-drying.html#solar-electric">Solar and electric drying</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link is-current" href="../pages/learn.html" aria-current="page">Learn</a>
+          <button class="nav__toggle nav__toggle--icon" type="button" aria-expanded="false" aria-controls="nav-learn" aria-label="Learn submenu"><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-learn">
+            <ul>
+              <li><a href="../pages/learn.html?type=article">Articles</a></li>
+              <li><a href="../pages/learn.html?type=guide">Technical guides</a></li>
+              <li><a href="../pages/learn.html?type=case-study">Case studies</a></li>
+              <li><a href="../pages/learn.html?type=story">Field stories</a></li>
+              <li><a href="../pages/learn.html#reference-library">Reference library</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a class="nav__link" href="../pages/about.html">About Us</a>
+          <button class="nav__toggle nav__toggle--icon" type="button" aria-expanded="false" aria-controls="nav-about" aria-label="About Us submenu"><svg class="chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 4 6 8.5 10.5 4"/></svg></button>
+          <div class="nav__panel" id="nav-about">
+            <ul>
+              <li><a href="../pages/about.html#who">Who we are</a></li>
+              <li><a href="../pages/about.html#mission">Mission and vision</a></li>
+              <li><a href="../pages/about.html#capabilities">Engineering capabilities</a></li>
+              <li><a href="../pages/about.html#credentials">Credentials</a></li>
+              <li><a href="../pages/contact.html#faq">Questions and answers</a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="../pages/sustainability.html">Sustainability</a></li>
+      </ul>
+      <a class="btn btn--primary nav__cta" href="../pages/contact.html">Contact / Inquire</a>
+    </nav>
+  </div>
+</header>
+<!-- /@header -->
+
+<main id="main" tabindex="-1">
+<section class="page-hero page-hero--media">
+  <div class="page-hero__body">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li aria-current="page">Learn</li>
+      </ol>
+    </nav>
+    <div class="page-hero__inner">
+      <h1>Know-how that protects a harvest</h1>
+      <p class="lede">Plain-language guides, published research and worked examples on drying, storing, testing and monitoring grain.</p>
+    </div>
+  </div>
+  <div class="page-hero__media">
+    <img src="../images/maize-shelling-960.webp" srcset="../images/maize-shelling-480.webp 480w, ../images/maize-shelling-960.webp 960w, ../images/maize-shelling-1600.webp 1600w" sizes="(min-width: 900px) 42vw, 100vw" width="1600" height="1067" alt="Hands shelling maize into a basket of loose kernels" fetchpriority="high" decoding="async">
+  </div>
+</section>
+
+<section class="section" data-learn>
+  <div class="container">
+    <h2 class="visually-hidden">Browse all resources</h2>
+    <div class="filters">
+      <div class="filters__types" role="group" aria-label="Filter by type">
+        <button class="filter" type="button" data-filter-type="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-filter-type="article" aria-pressed="false">Articles</button>
+        <button class="filter" type="button" data-filter-type="guide" aria-pressed="false">Technical guides</button>
+        <button class="filter" type="button" data-filter-type="case-study" aria-pressed="false">Case studies</button>
+        <button class="filter" type="button" data-filter-type="story" aria-pressed="false">Field stories</button>
+      </div>
+      <div class="filters__topic">
+        <label for="topic">Topic</label>
+        <select id="topic">
+          <option value="all">All topics</option>
+          <option value="storage">Grain storage</option>
+          <option value="monitoring">Grain monitoring</option>
+          <option value="quality">Grain quality</option>
+          <option value="post-harvest">Post-harvest management</option>
+          <option value="sustainability">Sustainability</option>
+        </select>
+      </div>
+    </div>
+    <p class="filters__status" role="status"></p>
+    <div class="teaser-grid">
+        <article class="teaser" data-type="article" data-topic="post-harvest">
+          <div class="media media--landscape"><img src="../images/maize-cobs-960.webp" srcset="../images/maize-cobs-480.webp 480w, ../images/maize-cobs-960.webp 960w, ../images/maize-cobs-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Article</b> &middot; Post-harvest management &middot; 4 min read</p>
+          <h3><a href="articles/where-grain-is-lost.html">Where grain is lost between field and market</a></h3>
+          <p>Losses add up over many small steps. Knowing which step is worst on your site tells you where to spend first.</p>
+        </article>
+        <article class="teaser" data-type="guide" data-topic="storage">
+          <div class="media media--landscape"><img src="../images/maize-sacks-stacked-960.webp" srcset="../images/maize-sacks-stacked-480.webp 480w, ../images/maize-sacks-stacked-960.webp 960w, ../images/maize-sacks-stacked-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1064" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Technical guide</b> &middot; Grain storage &middot; 4 min read</p>
+          <h3><a href="articles/hermetic-bag-guide.html">How to fill, seal and check a hermetic bag</a></h3>
+          <p>A step-by-step guide to sealed bag storage, from checking the liner to opening it months later.</p>
+        </article>
+        <article class="teaser" data-type="guide" data-topic="quality">
+          <div class="media media--landscape"><img src="../images/maize-kernels-960.webp" srcset="../images/maize-kernels-480.webp 480w, ../images/maize-kernels-960.webp 960w, ../images/maize-kernels-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1068" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Technical guide</b> &middot; Grain quality &middot; 5 min read</p>
+          <h3><a href="articles/grain-moisture-guide.html">Understanding grain moisture</a></h3>
+          <p>What the number on the meter means, how to get a reading you can trust, and how drying changes weight.</p>
+        </article>
+        <article class="teaser" data-type="guide" data-topic="post-harvest">
+          <div class="media media--landscape"><img src="../images/solar-dryer-tunnel-960.webp" srcset="../images/solar-dryer-tunnel-480.webp 480w, ../images/solar-dryer-tunnel-960.webp 960w, ../images/solar-dryer-tunnel-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Technical guide</b> &middot; Post-harvest management &middot; 4 min read</p>
+          <h3><a href="articles/choosing-a-drying-method.html">Choosing a drying method</a></h3>
+          <p>Open sun, covered solar or heated air: what each does well, and the questions that settle the choice.</p>
+        </article>
+        <article class="teaser" data-type="article" data-topic="monitoring">
+          <div class="media media--landscape"><img src="../images/sensor-board-960.webp" srcset="../images/sensor-board-480.webp 480w, ../images/sensor-board-960.webp 960w, ../images/sensor-board-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="778" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Article</b> &middot; Grain monitoring &middot; 4 min read</p>
+          <h3><a href="articles/what-monitoring-tells-you.html">What a grain sensor can and cannot tell you</a></h3>
+          <p>Temperature, moisture and CO₂ each see part of the picture. Here is how to read them together.</p>
+        </article>
+        <article class="teaser" data-type="case-study" data-topic="monitoring">
+          <div class="media media--landscape"><img src="../images/grain-silos-night-960.webp" srcset="../images/grain-silos-night-480.webp 480w, ../images/grain-silos-night-960.webp 960w, ../images/grain-silos-night-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1094" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Case study</b> &middot; Grain monitoring &middot; 3 min read<br>Published research, not a Kolman Grains project</p>
+          <h3><a href="articles/co2-hot-spot-study.html">Finding a hot spot by its breath: CO₂ sensing in stored maize</a></h3>
+          <p>Researchers in the United States created a hot spot on purpose, then compared a CO₂ sensor with temperature cables.</p>
+        </article>
+        <article class="teaser" data-type="case-study" data-topic="quality post-harvest">
+          <div class="media media--landscape"><img src="../images/maize-drying-field-960.webp" srcset="../images/maize-drying-field-480.webp 480w, ../images/maize-drying-field-960.webp 960w, ../images/maize-drying-field-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1064" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Case study</b> &middot; Grain quality &middot; 3 min read<br>Published research, not a Kolman Grains project</p>
+          <h3><a href="articles/kenya-aflatoxin-trial.html">Kenya: training and a drying sheet cut aflatoxin by more than half</a></h3>
+          <p>A randomised trial in Meru and Tharaka-Nithi compared several ways to keep maize safe. The cheapest did most of the work.</p>
+        </article>
+        <article class="teaser" data-type="story" data-topic="storage post-harvest">
+          <div class="media media--landscape"><img src="../images/maize-shelling-960.webp" srcset="../images/maize-shelling-480.webp 480w, ../images/maize-shelling-960.webp 960w, ../images/maize-shelling-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1067" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Field story</b> &middot; Grain storage &middot; 4 min read<br>Illustrative scenario, not a real client</p>
+          <h3><a href="articles/a-season-in-store.html">A season in store: ten bags of maize, month by month</a></h3>
+          <p>Follow one household’s maize from harvest to the lean months, and the decisions that decide what is left.</p>
+        </article>
+        <article class="teaser" data-type="story" data-topic="quality monitoring">
+          <div class="media media--landscape"><img src="../images/rice-sacks-field-960.webp" srcset="../images/rice-sacks-field-480.webp 480w, ../images/rice-sacks-field-960.webp 960w, ../images/rice-sacks-field-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="1200" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Field story</b> &middot; Grain quality &middot; 4 min read<br>Illustrative scenario, not a real client</p>
+          <h3><a href="articles/collection-centre.html">One load through a collection centre</a></h3>
+          <p>Twenty minutes at the intake bay, and how a clear routine turns a dispute into a decision.</p>
+        </article>
+        <article class="teaser" data-type="article" data-topic="sustainability">
+          <div class="media media--landscape"><img src="../images/maize-field-trees-960.webp" srcset="../images/maize-field-trees-480.webp 480w, ../images/maize-field-trees-960.webp 960w, ../images/maize-field-trees-1600.webp 1600w" sizes="(min-width: 1025px) 30vw, (min-width: 620px) 45vw, 92vw" width="1600" height="900" alt="" loading="lazy" decoding="async"></div>
+          <p class="teaser__meta"><b>Article</b> &middot; Sustainability &middot; 3 min read</p>
+          <h3><a href="articles/food-loss-and-climate.html">Why saved grain is climate-smart grain</a></h3>
+          <p>Food that never reaches a plate still cost land, water and fuel. Cutting loss is adaptation and mitigation in one step.</p>
+        </article>
+    </div>
+    <div data-learn-empty hidden>
+      <h3>Nothing here yet</h3>
+      <p>No resources match both filters. Try another topic, or start again.</p>
+    </div>
+    <div class="btn-row"><button class="text-link" type="button" data-learn-reset hidden>Clear filters</button></div>
+  </div>
+</section>
+
+<section class="section section--grey">
+  <div class="container">
+    <div class="section-head"><h2>How to read our content</h2></div>
+    <div class="columns columns--4">
+      <div><h3>Articles</h3><p>Background and explanation, with sources listed beside the text.</p></div>
+      <div><h3>Technical guides</h3><p>Step-by-step practice you can follow on site.</p></div>
+      <div><h3>Case studies</h3><p>Published independent research, summarised. These are not Kolman Grains projects.</p></div>
+      <div><h3>Field stories</h3><p>Invented but realistic scenarios that show how decisions play out.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reference-library">
+  <div class="container">
+    <div class="section-head"><h2>Reference library</h2><p>Independent sources we use and recommend. Each link opens another organisation’s website.</p></div>
+    <ul class="ref-list">
+      <li><a href="https://openknowledge.worldbank.org/handle/10986/2824" rel="noopener">Missing Food</a><p>World Bank report on grain losses after harvest in sub-Saharan Africa.</p></li>
+      <li><a href="https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/1231-global-food-losses/en" rel="noopener">Global food losses, SDG 12.3.1</a><p>FAO’s current figures by region and food group.</p></li>
+      <li><a href="https://www.aphlis.net/" rel="noopener">APHLIS</a><p>The African Postharvest Losses Information System, with estimates by country and crop.</p></li>
+      <li><a href="https://www.extension.entm.purdue.edu/publications/E-265.pdf" rel="noopener">Using PICS bags for grain storage</a><p>Purdue University’s illustrated guide to triple-layer hermetic bags (PDF).</p></li>
+      <li><a href="http://www.knowledgebank.irri.org/" rel="noopener">Rice Knowledge Bank</a><p>Drying, storage and grading guidance from the International Rice Research Institute.</p></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7001978/" rel="noopener">Aflatoxin control: evidence from Kenya</a><p>The full text of the trial summarised in our case study.</p></li>
     </ul>
-    <div class="nav-right">
-      <span class="lang-toggle">EN</span>
-      <a href="contact.html" class="btn-inquire">Inquire</a>
-    </div>
-    <button class="hamburger" id="hamburger">&#9776;</button>
-  </div>
-</nav>
-
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <div class="container page-hero-content">
-    <p class="eyebrow">Learn</p>
-    <h1>Knowledge That<br />Protects Harvests.</h1>
-    <p>Articles, case studies, technical guides, and field stories — everything you need to understand post-harvest management and make better decisions for your grain.</p>
   </div>
 </section>
 
-<!-- WAVE -->
-<div class="wave-divider">
-  <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
-  </svg>
-</div>
+<section class="cta">
+  <div class="container cta__inner">
+    <h2>Have a question about your grain?</h2>
+    <div>
+      <p class="lede">Ask about storage, moisture, drying or quality for any crop, at any scale.</p>
+      <div class="btn-row">
+        <a class="btn btn--accent" href="contact.html?about=Technical+advice">Ask a question</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
 
-<!-- FILTER TABS -->
-<section class="learn-section">
+<!-- @footer -->
+<footer class="site-footer">
   <div class="container">
-    <div class="learn-filter-bar">
-      <button class="filter-btn active" onclick="filterLearn('all', this)">All</button>
-      <button class="filter-btn" onclick="filterLearn('article', this)">Articles</button>
-      <button class="filter-btn" onclick="filterLearn('case-study', this)">Case Studies</button>
-      <button class="filter-btn" onclick="filterLearn('guide', this)">Technical Guides</button>
-      <button class="filter-btn" onclick="filterLearn('story', this)">Field Stories</button>
-    </div>
-
-    <div class="learn-grid" id="learnGrid">
-
-      <div class="learn-card" data-category="article">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#1a5c2b,#2d8a45)">
-          <span class="learn-tag">Article</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Post-Harvest Management · 5 min read</span>
-          <h3>Why 40% of Africa's Maize Never Reaches the Market</h3>
-          <p>A deep dive into the causes of post-harvest grain loss across Sub-Saharan Africa — and the engineering solutions that are changing the equation.</p>
-          <a href="#" class="card-link">Read Article →</a>
-        </div>
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="logo" href="../index.html">
+          <span class="logo__mark" aria-hidden="true">KG</span>
+          <span class="logo__text">KOLMAN <span>GRAINS</span></span><span class="visually-hidden"> home</span>
+        </a>
+        <p>Grain drying, analysis, storage and monitoring, engineered for African harvests.</p>
+        <a class="btn btn--accent" href="../pages/contact.html">Send an enquiry</a>
       </div>
-
-      <div class="learn-card" data-category="case-study">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#0d2b1a,#1a5c2b)">
-          <span class="learn-tag">Case Study</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Kenya · Maize · 2024</span>
-          <h3>Nakuru Cooperative: From 40% Loss to 5% With Hermetic Storage</h3>
-          <p>How a 400-member cooperative in Kenya's Rift Valley transformed their grain storage operation using Kolman hermetic bags and monitoring systems.</p>
-          <a href="#" class="card-link">Read Case Study →</a>
-        </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="../pages/grain-storage.html">Grain Storage</a></li>
+          <li><a href="../pages/grain-monitoring.html">Grain Monitoring</a></li>
+          <li><a href="../pages/grain-analysers.html">Grain Analysers</a></li>
+          <li><a href="../pages/grain-drying.html">Grain Drying</a></li>
+        </ul>
       </div>
-
-      <div class="learn-card" data-category="guide">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#2a4a0d,#3a6a1a)">
-          <span class="learn-tag">Technical Guide</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Hermetic Technology · 8 min read</span>
-          <h3>How to Seal and Verify a Hermetic Bag: Step-by-Step Guide</h3>
-          <p>A practical field guide to correctly sealing, labelling, and verifying hermetic storage bags — including how to use an O₂ analyser to confirm seal integrity.</p>
-          <a href="#" class="card-link">Read Guide →</a>
-        </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../pages/about.html">About Us</a></li>
+          <li><a href="../pages/sustainability.html">Sustainability</a></li>
+          <li><a href="../pages/learn.html">Learn</a></li>
+        </ul>
       </div>
-
-      <div class="learn-card" data-category="story">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#1a3a0d,#2a5a1a)">
-          <span class="learn-tag">Field Story</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Uganda · Rice · 2025</span>
-          <h3>From Farm to Classroom: Safe Storage Strengthens School Nutrition in Uganda</h3>
-          <p>How a school feeding programme in Eastern Uganda used Kolman storage systems to ensure safe, nutritious meals for 2,000 students throughout the dry season.</p>
-          <a href="#" class="card-link">Read Story →</a>
-        </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="../pages/contact.html">Contact Us</a></li>
+          <li><a href="../pages/contact.html#faq">FAQs</a></li>
+          <li><a href="../pages/privacy.html">Website privacy</a></li>
+          <li><a href="../pages/image-credits.html">Image credits</a></li>
+        </ul>
       </div>
-
-      <div class="learn-card" data-category="article">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#1a5c2b,#0d3318)">
-          <span class="learn-tag">Article</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Grain Monitoring · 6 min read</span>
-          <h3>IoT in the Silo: How Real-Time Monitoring is Transforming African Grain Trade</h3>
-          <p>From temperature cables to cloud dashboards — a look at how IoT grain monitoring is closing the data gap between harvest and export across East Africa.</p>
-          <a href="#" class="card-link">Read Article →</a>
-        </div>
-      </div>
-
-      <div class="learn-card" data-category="case-study">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#0d1b0f,#1a5c2b)">
-          <span class="learn-tag">Case Study</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Tanzania · Rice · 2024</span>
-          <h3>Mbeya Rice Farmers: Collapsible Dryers Cut Contamination by 90%</h3>
-          <p>A pilot programme in Tanzania's Southern Highlands replaced open-air pavement drying with Kolman collapsible dryers — delivering measurable quality and yield improvements.</p>
-          <a href="#" class="card-link">Read Case Study →</a>
-        </div>
-      </div>
-
-      <div class="learn-card" data-category="guide">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#1a4a2b,#2d8a45)">
-          <span class="learn-tag">Technical Guide</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Grain Quality · 7 min read</span>
-          <h3>Understanding Grain Moisture: The Number That Determines Everything</h3>
-          <p>Why the moisture content of your grain at harvest is the single most important factor in determining storage success — and how to measure and manage it correctly.</p>
-          <a href="#" class="card-link">Read Guide →</a>
-        </div>
-      </div>
-
-      <div class="learn-card" data-category="story">
-        <div class="learn-card-img" style="background:linear-gradient(135deg,#2a5a1a,#1a3a0d)">
-          <span class="learn-tag">Field Story</span>
-        </div>
-        <div class="learn-card-body">
-          <span class="learn-meta">Ethiopia · Teff · 2025</span>
-          <h3>Bubble Dryers in the Amhara Region: Beating the Rains, Protecting the Harvest</h3>
-          <p>How smallholder teff farmers in Ethiopia's Amhara region used Kolman solar bubble dryers to protect their harvest from the unpredictable short rain season.</p>
-          <a href="#" class="card-link">Read Story →</a>
-        </div>
-      </div>
-
     </div>
-
-    <div class="centered" style="margin-top:3rem">
-      <a href="#" class="btn-outline-green">Load More Articles</a>
+    <div class="site-footer__base">
+      <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
+      <p>Photographs are illustrative and do not show Kolman Grains installations.</p>
     </div>
-  </div>
-</section>
-
-<!-- RESOURCES LIBRARY -->
-<section class="products-section" style="background:var(--grey)">
-  <div class="container">
-    <div class="section-header">
-      <h2>Resources <span class="green">Library</span></h2>
-      <p>Technical manuals, product videos, and educational media — freely available for farmers, extension workers, and researchers.</p>
-    </div>
-    <div class="resources-grid">
-      <a href="#" class="resource-card">
-        <div class="resource-icon">📹</div>
-        <h4>Product Videos &amp; Manuals</h4>
-        <p>Step-by-step installation and usage videos for all Kolman products.</p>
-      </a>
-      <a href="#" class="resource-card">
-        <div class="resource-icon">📚</div>
-        <h4>Educational Media</h4>
-        <p>Infographics, posters, and training materials in English, Kiswahili, and French.</p>
-      </a>
-      <a href="#" class="resource-card">
-        <div class="resource-icon">📄</div>
-        <h4>Impact Report 2025</h4>
-        <p>Our latest annual impact report — environmental outcomes, farmer data, and programme results.</p>
-      </a>
-      <a href="#" class="resource-card">
-        <div class="resource-icon">🌿</div>
-        <h4>Hermetic Technology Guide</h4>
-        <p>The complete technical reference for hermetic storage — science, application, and verification.</p>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="cta-banner">
-  <div class="container">
-    <h2>Have a Question About Your Grain?</h2>
-    <p>Our technical team is available to advise on storage, moisture management, drying, and quality analysis for any crop or scale of operation.</p>
-    <a href="contact.html" class="btn-white">Ask Our Team</a>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <div class="footer-logo">
-        <span class="logo-icon">KG</span>
-        <span class="logo-text">KOLMAN<span>GRAINS</span></span>
-      </div>
-      <p>Protecting Africa's harvest through innovative grain storage, monitoring, analysis, and drying solutions.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Company</h4>
-      <a href="about.html">About Us</a>
-      <a href="learn.html">Articles</a>
-      <a href="#">Press Release</a>
-    </div>
-    <div class="footer-col">
-      <h4>Solutions</h4>
-      <a href="grain-storage.html">Grain Storage</a>
-      <a href="grain-monitoring.html">Grain Monitoring</a>
-      <a href="grain-analysers.html">Grain Analysers</a>
-      <a href="grain-drying.html">Grain Drying</a>
-    </div>
-    <div class="footer-col">
-      <h4>Get Help</h4>
-      <a href="contact.html">Contact Us</a>
-      <a href="#">Privacy Policy</a>
-      <a href="#">FAQs</a>
-    </div>
-    <div class="footer-col footer-newsletter">
-      <h4>Connect with Us!</h4>
-      <input type="email" placeholder="Email" />
-      <input type="text" placeholder="First Name" />
-      <button class="btn-primary" style="width:100%;margin-top:.5rem;cursor:pointer">Submit</button>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; 2026 Kolman Grains Engineering Ltd. All rights reserved.</p>
   </div>
 </footer>
-
-<script src="../js/main.js"></script>
-<script>
-function filterLearn(category, btn) {
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  document.querySelectorAll('.learn-card').forEach(card => {
-    if (category === 'all' || card.dataset.category === category) {
-      card.style.display = 'flex';
-    } else {
-      card.style.display = 'none';
-    }
-  });
-}
-</script>
+<!-- /@footer -->
 </body>
 </html>
