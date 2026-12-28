@@ -25,7 +25,7 @@
 
 | Item | Where it goes |
 |---|---|
-| Product data sheets | Specification tables, now marked "Awaiting confirmation" |
+| Product data sheets | Specification tables, which hold no figures yet |
 | History, leadership, certificates, partners | About, Credentials section |
 | Testimonials with written consent | Homepage, before Stories and studies |
 | Real projects | Learn, as case studies |

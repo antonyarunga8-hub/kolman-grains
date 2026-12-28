@@ -10,7 +10,7 @@
 - The product range and each product's description, "Suits" and "Keep in mind" text
 - The answers in Questions and answers (Contact)
 
-Specification tables show "Awaiting confirmation" where v1.0 had figures nobody could support.
+Specification tables list what is needed to size each product. The v1.0 figures had no support, so no figures are published.
 
 ## Figures and their sources
 
@@ -32,7 +32,7 @@ Rows marked "summary only" should be read in full by someone technical before la
 Ten pieces: three technical guides, three articles, two case studies and two field stories.
 
 - **Case studies** summarise other people's published research and say so.
-- **Field stories** are invented and carry the label "Illustrative scenario, not a real client".
+- **Field stories** are invented and carry the label "Illustrative scenario".
 
 ## Trade marks
 
@@ -45,7 +45,7 @@ A search found no "Kolman Grains Engineering Ltd". The nearest match is Kolman A
 
 ## Photographs
 
-All come from Wikimedia Commons under licences that allow commercial use. None shows a Kolman Grains installation, and the footer says so on every page.
+All come from Wikimedia Commons under licences that allow commercial use. None shows a Kolman Grains installation.
 
 - Credits and links are published at `/pages/image-credits`, generated from `images/credits.json`. Keep that page while the photographs are in use: attribution is a licence condition.
 - Images were resized and converted to WebP. Where the licence is CC BY-SA, adapted versions stay under the same licence.

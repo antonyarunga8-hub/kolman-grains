@@ -367,7 +367,6 @@ figcaption { margin-top: .75rem; }
 .table tbody th { font-weight: 600; color: var(--text-dark); }
 /* Actions that follow a block */
 .table-wrap + .btn-row, .teaser-grid ~ .btn-row { margin-top: 2.5rem; }
-.status { display: inline-block; padding: .2rem .65rem; border-radius: 4px; background: #FCEBDD; color: #7A3605; font-size: var(--step--1); font-weight: 600; line-height: 1.4; }
 .callout { border-left: 4px solid var(--orange); background: var(--grey); padding: 1.25rem 1.5rem; }
 .section--grey .callout { background: var(--white); }
 .callout strong { color: var(--text-dark); }
