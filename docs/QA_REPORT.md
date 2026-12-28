@@ -58,7 +58,7 @@ Accessibility, best practices and SEO scored 100 on all five pages in both modes
 | Unknown addresses | Site's own 404 page, status 404 |
 | `/README.md`, `/docs/`, `/tools/`, `/partials/` files | 404 |
 | Security and font cache headers | Present as configured |
-| Enquiry form | **Not registered yet.** Netlify still serves the form's `data-netlify` attribute, which it removes once detection is on. |
+| Enquiry form | Working since 28 December 2026. A test sent through the live Contact page was accepted (200), and the site owner confirmed that it reached both Netlify and the notification inbox. An unregistered form name still gets 404. |
 | Lighthouse | No usable result. The test machine's connection was dropping, for other websites too. |
 
 `/readme.md` in lower case is still served, because Netlify ignores letter case for files but not for redirects. The file holds nothing private.
@@ -70,7 +70,7 @@ Accessibility, best practices and SEO scored 100 on all five pages in both modes
 
 ## Not tested
 
-- A real enquiry reaching an inbox: needs form detection and a recipient
+- Replying to a notification email, which should go to the visitor
 - Live performance, and the live site at phone sizes
 - Firefox, Safari and physical phones. Phone checks used Chrome with a small screen and touch.
 - Screen readers. axe finds only some accessibility problems, so this is not a claim of full WCAG 2.2 AA conformance.

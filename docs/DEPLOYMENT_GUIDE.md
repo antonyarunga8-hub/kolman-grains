@@ -12,7 +12,7 @@ npm test
 
 ## Turning on the enquiry form
 
-This version went live on 27 December 2026 with form detection still off.
+Done on 28 December 2026. Repeat these steps only if the site moves to another Netlify project.
 
 1. In Netlify, open **Forms** and choose **Enable form detection**. Detection only applies to deploys made afterwards.
 2. Redeploy: **Deploys > Trigger deploy**, or push a commit.

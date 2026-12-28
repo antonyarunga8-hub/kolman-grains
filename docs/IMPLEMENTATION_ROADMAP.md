@@ -5,7 +5,7 @@
 - Shared header and footer, accessible menus, all pages rebuilt on one design system
 - Homepage, four product pages, About, Sustainability, Contact
 - Knowledge centre with 10 pieces, filters and sources
-- Real enquiry form with honest failure handling
+- Real enquiry form with honest failure handling, live and delivering to the notification inbox
 - Licensed, credited, responsive images
 - SEO, security headers, 404, privacy notice
 - Automated checks and documentation
@@ -14,12 +14,11 @@
 
 | # | Needed | Who |
 |---|---|---|
-| 1 | Turn on form detection in Netlify, redeploy, add a notification recipient, send a test enquiry ([steps](DEPLOYMENT_GUIDE.md)) | Whoever has Netlify access |
-| 2 | Verified phone, email and address | Client |
-| 3 | Approval of the wording, above all mission, vision, capabilities and product descriptions, which are proposals | Client |
-| 4 | Confirmation that every product shown is actually sold | Client |
-| 5 | Trade mark check on "bubble dryer" | Client, with legal advice |
-| 6 | How long enquiries are kept, and the data protection contact | Client |
+| 1 | Verified phone, email and address | Client |
+| 2 | Approval of the wording, above all mission, vision, capabilities and product descriptions, which are proposals | Client |
+| 3 | Confirmation that every product shown is actually sold | Client |
+| 4 | Trade mark check on "bubble dryer" | Client, with legal advice |
+| 5 | How long enquiries are kept, and the data protection contact | Client |
 
 ## When the client supplies it
 
