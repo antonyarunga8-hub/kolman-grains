@@ -1,0 +1,23 @@
+{
+  "name": "kolman-grains-platform",
+  "private": true,
+  "type": "module",
+  "description": "Kolman Grains business platform: API, CMS, CRM and admin",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "node platform/cli.mjs dev",
+    "build": "node platform/build.mjs",
+    "migrate": "node platform/cli.mjs migrate",
+    "kg": "node platform/cli.mjs",
+    "test": "node --test --test-concurrency=1 platform/test/"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  }
+}
