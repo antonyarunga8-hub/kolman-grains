@@ -66,9 +66,10 @@ function creditsBlock() {
       </tr>`).join('\n      ');
 }
 
-export function render(page) {
+export const render = page => stamp(page, read(page));
+/* Fills the shared blocks of any page, including pages the CMS generates. */
+export function stamp(page, html) {
   const root = rootFor(page);
-  let html = read(page);
   const blocks = {
     meta: () => metaBlock(page, html, root),
     header: () => headerBlock(page, root),
