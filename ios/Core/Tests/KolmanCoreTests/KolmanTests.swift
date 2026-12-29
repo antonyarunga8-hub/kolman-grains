@@ -49,7 +49,7 @@ final class Stub: URLProtocol {
     func testStaffRecordsKeepServerNames() async throws { Stub.answer = { _ in (200, #"{"rows":[{"id":5,"stage_id_label":"New enquiry","total":1234.5,"_actions":[{"name":"convert","label":"Make customer","fields":[],"confirm":null}]}],"total":1}"#) }; let k = app(); let r = try await k.records("leads", search: "a&b+c"); XCTAssertEqual(r.rows[0].text("stage_id_label"), "New enquiry"); XCTAssertEqual(r.rows[0].id, 5); XCTAssertEqual(k.actions(r.rows[0]).first?.name, "convert"); XCTAssertTrue(Stub.seen[0].path.contains("q=a%26b%2Bc")) }
     func testLargeFilesAreStoppedBeforeSending() async { let k = app(); _ = await refused(413) { try await k.attach(1, name: "x", Data(count: Kolman.maxFile + 1)) }; XCTAssertTrue(Stub.seen.isEmpty) }
     func testText() {
-        XCTAssertEqual(Show.money(1234.5, "KES"), "KES 1,234.50"); XCTAssertEqual(Show.day("2027-01-18"), "18 Jan 2027"); XCTAssertEqual(Show.time("2026-12-29T18:22:47.94+00:00", zone: TimeZone(identifier: "Africa/Nairobi")!), "29 Dec 2026, 21:22")
+        XCTAssertEqual(Show.money(1234.5, "KES"), "KES 1,234.50"); XCTAssertEqual(Show.day("2027-01-18"), "18 Jan 2027"); XCTAssertEqual(Show.day("2026-12-29T21:07:00+00:00", zone: TimeZone(identifier: "Africa/Nairobi")!), "30 Dec 2026"); XCTAssertEqual(Show.time("2026-12-29T18:22:47.94+00:00", zone: TimeZone(identifier: "Africa/Nairobi")!), "29 Dec 2026, 21:22")
         XCTAssertEqual(Show.words("pending_approval"), "Pending approval"); XCTAssertEqual(Show.label("next_follow_up_on"), "Next follow-up"); XCTAssertEqual(Show.size(70), "1 KB"); XCTAssertEqual(Set(EnquiryDraft().problems.keys), ["name", "email", "message"]); XCTAssertTrue(draft.problems.isEmpty)
     }
 }

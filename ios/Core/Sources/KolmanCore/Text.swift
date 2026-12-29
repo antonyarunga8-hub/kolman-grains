@@ -4,8 +4,9 @@ public enum Show {
     private static let uk = Locale(identifier: "en_GB")
     public static func money(_ amount: Double, _ currency: String) -> String { "\(currency) \(amount.formatted(.number.precision(.fractionLength(2)).locale(uk)))" }
     public static func number(_ n: Double) -> String { n.formatted(.number.precision(.fractionLength(0...3)).locale(uk)) }
-    public static func day(_ s: String?) -> String {
-        guard let s else { return "" }; let p = s.prefix(10).split(separator: "-").compactMap { Int($0) }
+    /// Accepts a plain date, or a moment, which is shown as the day it was where the reader is.
+    public static func day(_ s: String?, zone: TimeZone = .current) -> String {
+        guard let s else { return "" }; if s.count > 10, let d = parse(s) { return format("d MMM yyyy", zone).string(from: d) }; let p = s.prefix(10).split(separator: "-").compactMap { Int($0) }
         guard p.count == 3, let d = calendar.date(from: DateComponents(year: p[0], month: p[1], day: p[2])) else { return s }
         return format("d MMM yyyy", calendar.timeZone).string(from: d)
     }
