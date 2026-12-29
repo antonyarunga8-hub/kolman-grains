@@ -1,4 +1,5 @@
-/* TEST DATA ONLY. Each test file gets its own in-memory database, which disappears when it ends. */
+/* TEST DATA ONLY. Each test file gets its own in-memory database, which disappears when it ends.
+   With KG_TEST_DRIVER=pg the same tests go through the production driver, see pgwire.mjs. */
 import { connect, migrate } from '../server/db.mjs';
 import { seed } from '../server/seed.mjs';
 import { importPages } from '../cli.mjs';
@@ -8,7 +9,7 @@ import { hashPassword } from '../server/auth.mjs';
 export const PASSWORD = 'correct-horse-battery';
 let hash;
 export async function setup() {
-  const db = await connect({ url: '' }); await migrate(db); await seed(db); await importPages(db);
+  const wire = process.env.KG_TEST_DRIVER === 'pg' ? await (await import('./pgwire.mjs')).pgServer() : null; const db = await connect({ url: wire?.url ?? '' }); await migrate(db); await seed(db); await importPages(db);
   const errors = []; const s = await serve(db, { log: (...a) => errors.push(a.join(' ')) });
   const user = async (role, name = role, customerId = null) => {
     hash ||= await hashPassword(PASSWORD); const email = `${name}@test.invalid`;
@@ -17,7 +18,7 @@ export async function setup() {
   };
   const login = async (role, name, customerId) => { const u = await user(role, name, customerId); await u.ok('POST', '/auth/login', { email: u.email, password: PASSWORD }); return u; };
   const customer = async name => { const c = await db.one('insert into customers (name, email) values ($1,$2) returning id', [name, `${name}@test.invalid`]); return { ...(await login('customer', name, c.id)), customerId: c.id }; };
-  return { db, url: s.url, app: s.app, errors, user, login, customer, close: async () => { await s.close(); await db.close(); } };
+  return { db, url: s.url, app: s.app, errors, user, login, customer, close: async () => { await s.close(); await db.close(); await wire?.close(); } };
 }
 export function client(url) {
   let jar = '';

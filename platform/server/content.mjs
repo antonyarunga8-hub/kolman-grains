@@ -172,10 +172,10 @@ export function sitemap(pages) {
 /* ── Editorial workflow ────────────────────────────────────────────────── */
 const STEPS = {
   submit: { from: ['draft'], to: 'in_review', perm: 'content.write', label: 'Send for review' },
-  request_changes: { from: ['in_review', 'approved', 'scheduled'], to: 'draft', perm: 'content.review', label: 'Ask for changes', note: true },
   approve: { from: ['in_review'], to: 'approved', perm: 'content.review', label: 'Approve' },
   schedule: { from: ['approved'], to: 'scheduled', perm: 'content.publish', label: 'Schedule', when: true },
   publish: { from: ['approved', 'scheduled'], to: 'published', perm: 'content.publish', label: 'Publish now' },
+  request_changes: { from: ['in_review', 'approved', 'scheduled'], to: 'draft', perm: 'content.review', label: 'Ask for changes', note: true },
   archive: { from: ['draft', 'approved', 'published'], to: 'archived', perm: 'content.publish', label: 'Archive' },
   restore: { from: ['archived'], to: 'draft', perm: 'content.write', label: 'Restore as draft' }
 };

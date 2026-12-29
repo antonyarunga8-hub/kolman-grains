@@ -45,7 +45,7 @@ const commands = {
 const tablesOf = async db => (await db.rows(`select table_name as t from information_schema.tables where table_schema = current_schema() and table_type = 'BASE TABLE' order by 1`)).map(r => r.t);
 const SKIP = ['sessions', 'auth_tokens', 'rate_limits'];                    // access secrets are never exported
 export async function backup(db, file) {
-  const out = await db.tx(async tx => { await tx.raw('set transaction isolation level repeatable read', []); const o = {}; for (const t of await tablesOf(db.kind === 'pglite' ? tx : db)) if (!SKIP.includes(t)) o[t] = t === 'file_data' ? (await tx.rows(`select file_id, encode(data,'base64') as data from file_data`)) : await tx.rows(`select * from "${t}"`); return o; });
+  const out = await db.tx(async tx => { await tx.raw('set transaction isolation level repeatable read', []); const o = {}; for (const t of await tablesOf(tx)) if (!SKIP.includes(t)) o[t] = t === 'file_data' ? (await tx.rows(`select file_id, encode(data,'base64') as data from file_data`)) : await tx.rows(`select * from "${t}"`); return o; });
   fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, zlib.gzipSync(JSON.stringify({ taken: new Date().toISOString(), tables: out })));
 }
 /* Loads a backup into an empty, migrated database, keeping every id and time. */
