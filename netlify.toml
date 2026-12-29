@@ -5,9 +5,11 @@
   publish = "dist"
   functions = "netlify/functions"
 
+# The API reads page templates and database migrations at run time, so they travel with the code.
+# "nft" keeps the folder layout those reads depend on.
 [functions]
-  node_bundler = "esbuild"
-  external_node_modules = ["@electric-sql/pglite"]
+  node_bundler = "nft"
+  included_files = ["index.html", "404.html", "pages/**", "partials/**", "tools/site.config.json", "images/credits.json", "platform/db/*.sql", "!node_modules/@electric-sql/**"]
 
 [[headers]]
   for = "/*"
