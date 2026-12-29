@@ -24,7 +24,9 @@ export async function world() {
 }
 export async function browser() { return chromium.launch({ channel: 'chrome' }); }
 export async function signIn(page, url, email, to = '/admin/') { await page.goto(url + to); await page.fill('input[name=email]', email); await page.fill('input[name=password]', PASSWORD); await page.click('button[type=submit]'); await page.waitForSelector('main .page-head'); }
-export async function open(page, hash) { await page.evaluate(x => { location.hash = x; }, hash); await page.waitForTimeout(60); await page.waitForFunction(() => !document.querySelector('main .loading') && document.querySelector('main h1, main .empty--bad'), null, { timeout: 15000 }); await page.waitForLoadState('networkidle'); }
+export async function open(page, hash) {
+  await page.evaluate(x => new Promise(done => { if (location.hash === x || (location.hash === '' && x === '#')) return done(); window.addEventListener('hashchange', () => done(), { once: true }); location.hash = x; }), hash);
+  await page.waitForFunction(() => { const m = document.querySelector('main'); return !m.hasAttribute('aria-busy') && m.querySelector('h1, .empty--bad'); }, null, { timeout: 15000 }); await page.waitForLoadState('networkidle'); }
 export const audit = async (page, name, problems) => {
   const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); if (over > 0) problems.push(`${name}: scrolls sideways by ${over}px`); if (await page.$('main .empty--bad')) problems.push(`${name}: ${await page.textContent('main .empty--bad')}`);
   await page.evaluate(f => window.axe || new Promise(r => { r(f); }), 0); if (!(await page.evaluate(() => !!window.axe))) await page.evaluate((await import('node:fs')).readFileSync(axe, 'utf8')); const v = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] })).violations.map(x => `${x.id} (${x.nodes.length}) ${x.nodes[0].target} ${x.nodes[0].failureSummary.split('\n')[1] || ''}`)); for (const x of v) problems.push(`${name}: ${x}`);

@@ -54,7 +54,7 @@ export function form(fields, values = {}, { submit = 'Save', onsubmit, cancel } 
   const el = h('form', { noValidate: true, onsubmit: async e => {
     e.preventDefault(); if (save.getAttribute('aria-busy') === 'true') return; note.textContent = ''; for (const f of fields) mark(f.name, ''); const v = read(); const miss = Object.fromEntries(fields.filter(f => f.required && (v[f.name] === null || v[f.name] === undefined)).map(f => [f.name, 'This field is required.']));
     if (Object.keys(miss).length) return show(miss, 'Please check the highlighted fields.');
-    save.setAttribute('aria-busy', 'true'); try { await onsubmit(v); } catch (x) { if (!(x instanceof ApiError)) console.error(x); show(x.fields || {}, x.message); } finally { save.removeAttribute('aria-busy'); }
+    save.setAttribute('aria-busy', 'true'); try { await onsubmit(v); el.dispatchEvent(new Event('saved', { bubbles: true })); } catch (x) { if (!(x instanceof ApiError)) console.error(x); show(x.fields || {}, x.message); } finally { save.removeAttribute('aria-busy'); }
   } }, note, h('div', { class: 'fields' }, rows), h('div', { class: 'actions' }, save, cancel && button('Cancel', cancel)));
   const mark = (n, t) => { const c = controls[n]; if (!c) return; c.closest('.field').querySelector('.error').textContent = t; if (t) c.setAttribute('aria-invalid', 'true'); else c.removeAttribute('aria-invalid'); };
   const show = (errs, msg) => { note.textContent = msg + Object.entries(errs).filter(([k]) => !controls[k]).map(([k, t]) => ` ${label(k)}: ${t}`).join(''); const ks = Object.keys(errs).filter(k => controls[k]); ks.forEach(k => mark(k, errs[k])); (controls[ks[0]] || note).focus?.(); if (!ks.length) note.scrollIntoView({ block: 'nearest' }); };
