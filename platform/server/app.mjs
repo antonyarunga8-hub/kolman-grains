@@ -13,6 +13,7 @@ import { REPORTS, runReport, csv } from './reports.mjs';
 import { emailConfigured, notifyPermission, notifyUser } from './notify.mjs';
 import { siteChanged } from './site.mjs';
 import { openapi } from './openapi.mjs';
+import { library } from './library.mjs';
 
 const VERSION = '1.0.0';
 const json = (data, status = 200, headers = {}) => new Response(JSON.stringify(data), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers } });
@@ -55,6 +56,9 @@ const withUrls = r => ({ ...r, files: r.files.map(f => ({ ...f, url: content.med
 on('GET', '/public/products', async c => ({ rows: (await c.db.rows(`select ${publicProduct} from products p join product_categories c on c.id = p.category_id where p.is_published order by c.position, p.name`)).map(withUrls) }), PUBLIC);
 on('GET', '/public/products/:slug', async c => { const r = await c.db.one(`select ${publicProduct} from products p join product_categories c on c.id = p.category_id where p.is_published and p.slug = $1`, [c.p.slug]); if (!r) throw missing('Product'); return withUrls(r); }, PUBLIC);
 on('GET', '/public/content', async c => ({ rows: (await c.db.rows(`select kind, slug, title, published_data as data, published_at from content_items where published_data is not null and kind in ('article','case_study','faq') order by published_at desc`)).map(r => ({ kind: r.kind, slug: r.slug, title: r.title, published_at: r.published_at, summary: r.data.summary ?? null, body: r.data.body ?? r.data.answer, topic: r.data.topic ?? null })) }), PUBLIC);
+on('GET', '/public/ranges', async c => ({ rows: (await library(c.db)).ranges }), PUBLIC);
+on('GET', '/public/guides', async c => ({ rows: (await library(c.db)).guides.map(({ blocks, sources, ...g }) => g) }), PUBLIC);
+on('GET', '/public/guides/:slug', async c => { const g = (await library(c.db)).guides.find(x => x.slug === c.p.slug); if (!g) throw missing('Guide'); return g; }, PUBLIC);
 on('POST', '/public/enquiries', async c => {
   await rateLimit(c.db, `enquiry:${c.ip}`, 10, 3600);
   const b = c.body; const key = /^[\w-]{16,64}$/.test(b.client_id || '') ? `app:${b.client_id}` : null;
