@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#1A5C2B</color>
+    <style name="Theme.Kolman" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Kolman.Start" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/green</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_mark</item>
+        <item name="postSplashScreenTheme">@style/Theme.Kolman</item>
+    </style>
+</resources>
