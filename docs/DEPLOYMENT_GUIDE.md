@@ -1,46 +1,56 @@
 # Deployment
 
-Netlify publishes the repository root of `main` to https://kolmangrains.netlify.app. **Every push to `main` goes live.** There is no build command.
+**Every push to `main` goes live** at https://kolmangrains.netlify.app. The version live today is commit `27aebaa`, the website without the platform.
 
-## Before pushing
+## What the first platform push changes
+
+`netlify.toml` now runs `node platform/build.mjs` and publishes `dist/` instead of the repository root. It also adds three functions. The public pages are the same, which a test checks. Until `DATABASE_URL` is set, `/admin/` and `/account/` open but say the service is not connected.
+
+Netlify's own packing of the functions has not been run. A test reproduces the file list, but the first deploy is the proof. **Use a deploy preview first**: push a branch, open a pull request, and check the preview address before merging.
+
+## 1. Test
 
 ```
-cd tools
-npm ci
-npm test
+npm ci && npm test
+node platform/test/ui.mjs
+cd tools && npm ci && npm test
 ```
 
-## Turning on the enquiry form
+## 2. Deploy the site
 
-Done on 28 December 2026. Repeat these steps only if the site moves to another Netlify project.
+- [ ] Preview opens with no console errors: home, one range, Learn, Contact
+- [ ] `/no-such-page` shows the site's 404 page
+- [ ] `/README.md`, `/docs/QA_REPORT.md`, `/platform/cli.mjs` give 404
+- [ ] `/api/v1/health` answers 503 with a plain message
+- [ ] An enquiry sent after merging arrives in Netlify and by email
 
-1. In Netlify, open **Forms** and choose **Enable form detection**. Detection only applies to deploys made afterwards.
-2. Redeploy: **Deploys > Trigger deploy**, or push a commit.
-3. Check that a form called `enquiry` now appears under **Forms**.
-4. Under **Forms > Submission notifications**, add an email notification to an inbox the client reads.
-5. Send a real enquiry from `/pages/contact`. Confirm that the page shows success, the entry appears in Netlify, the email arrives, and replying to it goes to the visitor. Look in Netlify's spam list if it is missing.
+## 3. Connect the database
 
-Check your Netlify plan's current form allowance.
+The client chooses and owns the account. Any PostgreSQL 15 or newer works. Choose a region with the client's data protection duties in mind, and turn on daily backups.
 
-## After every deploy
+1. Set `DATABASE_URL` on Netlify and in your own shell.
+2. `node platform/cli.mjs migrate`
+3. `node platform/cli.mjs import-products` and `import-marketing`. Nothing becomes public.
+4. `node platform/cli.mjs create-admin --name "…" --email … --url https://kolmangrains.netlify.app`
+5. Redeploy, open the link, choose a password.
+6. Send a test enquiry from Contact. It must appear in Netlify **and** as a lead. Delete it afterwards.
+7. Create a build hook in Netlify and set `NETLIFY_BUILD_HOOK`. Edit a page, publish it, and see it live.
 
-- [ ] Home, one product page, Learn and Contact load without console errors
-- [ ] `/no-such-page` shows the site's own 404 page
-- [ ] `/README.md`, `/docs/QA_REPORT.md`, `/tools/sync.mjs` and `/partials/header.html` return 404
-- [ ] Response headers include `content-security-policy`
+## 4. Email, when the client has a domain
 
-These passed on the first deploy, 27 December 2026.
+Verify the domain with the email service, set `RESEND_API_KEY` and `EMAIL_FROM`, redeploy. Messages already marked "held" are not sent later, so nobody receives old news. Then approve the wording and turn on "Acknowledge enquiries by email" if wanted.
 
-`node tools/lighthouse.mjs https://kolmangrains.netlify.app` measures the live site.
+## 5. Company domain
 
-## Moving to the company domain
+1. Add it under **Domain management** in Netlify. Keep any mail records.
+2. Change `siteUrl` in `tools/site.config.json`, run `node tools/sync.mjs`, and set `PUBLIC_URL`.
+3. Change the server address in both apps and release them.
+4. Submit `/sitemap.xml` in Google Search Console.
 
-`kolmangrains.com` was not registered in DNS when checked in December 2026. Once the client owns a domain:
+## Enquiry form
 
-1. Add it under **Domain management** in Netlify and follow the DNS steps. Preserve any mail records.
-2. Change `siteUrl` in `tools/site.config.json`, run `node tools/sync.mjs`, commit and push. This updates canonical links, social tags, the sitemap and `robots.txt`.
-3. Submit `/sitemap.xml` in Google Search Console.
+Working since 28 December 2026. If the site moves to another Netlify project: turn on form detection under **Forms**, redeploy, add an email notification, and send a real test.
 
-## Rolling back
+## Going back
 
-In Netlify, open **Deploys**, pick an earlier deploy and choose **Publish deploy**. Then revert the commit in Git, or the next push will bring the problem back. Rolling back to v1.0 also brings back its unverified claims and its form that sends nothing.
+In Netlify, **Deploys**, choose an earlier one, **Publish deploy**. Then revert the commit in Git, or the next push repeats the problem. Database migrations only add; restore a backup if data was damaged, see [BACKUP_AND_RECOVERY.md](BACKUP_AND_RECOVERY.md).

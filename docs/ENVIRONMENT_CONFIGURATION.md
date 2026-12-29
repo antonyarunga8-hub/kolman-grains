@@ -1,20 +1,32 @@
 # Environment configuration
 
-**The site needs no environment variables, API keys or secrets.** There is no `.env` file, and none should be added.
+Nothing here belongs in the repository. On Netlify, set these under **Project configuration > Environment variables**, for Functions and Builds.
 
-| Setting | Where | Value |
+| Variable | Needed for | Without it |
 |---|---|---|
-| Public address | `tools/site.config.json` | `siteUrl` |
-| Pages hidden from search | `tools/site.config.json` | `noindex` |
-| Headers, caching, blocked paths | `netlify.toml` | Overrides the Netlify dashboard |
-| Form detection, notification recipient | Netlify dashboard, **Forms** | Not stored in the repository |
+| `DATABASE_URL` | PostgreSQL connection, with `sslmode=require` | The API answers 503. The website works as before. |
+| `PUBLIC_URL` | Address used in emailed links | Netlify's own `URL` |
+| `NETLIFY_BUILD_HOOK` | Rebuilding the site after publishing | Published content waits for the next deploy |
+| `RESEND_API_KEY` | Sending email | Messages are kept in the outbox as "held" and are not sent |
+| `EMAIL_FROM` | Sender, on a domain the client owns | As above |
 
-## Development tools
+`KG_TEST_URL`, `KG_TEST_PASSWORD`, `KG_SHOTS` and `IOS_DEVICE` are used only by tests. `CHROME_PATH` points the website tests to another Chromium browser.
 
-- Node.js 20.11 or newer (tested on 26.15.0)
-- Google Chrome for browser tests and Lighthouse. Optional: `CHROME_PATH` points them to another Chromium browser.
-- `tools/package.json` holds development packages only. Visitors never receive them.
+## Settings kept in files
 
-## Values that need the client
+| Setting | Where |
+|---|---|
+| Public address, pages hidden from search | `tools/site.config.json` |
+| Headers, caching, function files | `netlify.toml` |
+| Android server address | `-Pserver=https://…`, default is the live site |
+| iOS server address | `KOLMAN_SERVER` in `ios/Config.xcconfig` |
+| Android signing | `android/keystore.properties`, ignored by Git |
+| iOS team | `ios/Signing.xcconfig`, ignored by Git |
 
-Notification email address, company domain, and the public phone, email and address. Do not commit personal inboxes or credentials. If a future service needs a secret, keep it in Netlify and use it in a serverless function: anything in `js/` is public.
+## Settings kept in the admin
+
+Company details on quotations, roles, message wording, reminders, pipeline stages, retention periods.
+
+## Development machine
+
+Node.js 20.11 or newer and Google Chrome. For Android: JDK 17 and Android SDK 35. For iOS: a Mac with Xcode 16. Local data lives in `.data/`, which Git ignores.
