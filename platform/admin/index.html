@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kolman Grains admin</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script type="module" src="/admin/app.js"></script>
+</head>
+<body class="signed-out">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <button id="menu" type="button" class="button button--plain" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a class="logo" href="#/"><span aria-hidden="true">KG</span> <b>KOLMAN <i>GRAINS</i></b></a>
+    <form id="find" role="search"><label class="sr" for="q">Search all records</label><input id="q" name="q" type="search" placeholder="Search all records"></form>
+    <div class="top__right"><a id="bell" href="#/notifications">Notifications</a><a id="who" href="#/account">Your account</a><button id="out" type="button" class="button button--plain">Sign out</button></div>
+  </header>
+  <nav id="nav" class="side" aria-label="Main"></nav>
+  <main id="main"><div class="loading" role="status">Loading…</div></main>
+  <noscript><p class="notice">This page needs JavaScript.</p></noscript>
+</body>
+</html>
