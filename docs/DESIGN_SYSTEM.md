@@ -47,3 +47,21 @@ Inter, self-hosted as one variable file. Sizes run from `--step--1` to `--step-4
 - Motion is short and never loops. It is off for visitors who ask for reduced motion.
 - Every control needs a visible focus outline and at least a 24px target; most are 44px or more.
 - Photographs need a caption when a reader could mistake them for Kolman Grains equipment.
+
+## Admin, customer area and apps
+
+| | Admin and customer area | Android | iOS |
+|---|---|---|---|
+| Tokens | `platform/admin/admin.css` | `Theme.kt` | `Parts.swift` |
+| Shared parts | `platform/admin/ui.js` | `Parts.kt` | `Parts.swift` |
+
+The same green, orange, dark and Inter are used everywhere. Corners are 6px. The buttons follow each platform's own habits: system back, system pickers, system text size.
+
+- Status is always written in words. Colour only supports it.
+- Empty lists say what will appear there and offer the next step.
+- Errors say what happened and what to do, next to the field where possible.
+- Touch targets are at least 44pt on iOS and 48dp on Android.
+
+## Marketing creative
+
+`marketing/render.mjs` draws every file from the same tokens: one idea per picture, one large line of text, line drawings instead of stock photographs, and the KG mark in the same corner. The renderer refuses text that does not fit.

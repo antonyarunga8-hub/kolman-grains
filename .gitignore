@@ -25,3 +25,7 @@ tools/reports/
 
 # Netlify CLI
 .netlify/
+
+# Platform
+.data/
+dist/

@@ -1,0 +1,41 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		0B8FE8C58B23D2288819C897 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KolmanGrains.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		4AE80A3C4C72E619445B7552 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KolmanGrainsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR;};
+		707A1B8AA6F495C9BF6658C2 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";};
+		011134986548F3458AA3E7E2 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>";};
+		0DADD36ECAC1823489C7025B = {isa = PBXFileReference; lastKnownFileType = wrapper; path = Core; sourceTree = "<group>";};
+		06B2F0BD778305D879FAE5AF = {isa = PBXFileSystemSynchronizedRootGroup; path = App; sourceTree = "<group>";};
+		A69EFF1D0C0E6A23E776B196 = {isa = PBXFileSystemSynchronizedRootGroup; path = UITests; sourceTree = "<group>";};
+		86024CAD1E83101D97359D73 = {isa = PBXGroup; children = (0B8FE8C58B23D2288819C897, 4AE80A3C4C72E619445B7552,); name = Products; sourceTree = "<group>";};
+		FAD58DE7366495DB4650CFEF = {isa = PBXGroup; children = (06B2F0BD778305D879FAE5AF, 0DADD36ECAC1823489C7025B, A69EFF1D0C0E6A23E776B196, 707A1B8AA6F495C9BF6658C2, 011134986548F3458AA3E7E2, 86024CAD1E83101D97359D73,); sourceTree = "<group>";};
+		8ACE371AC9C3A8DCBA54434B = {isa = PBXBuildFile; productRef = 07832926F152AE48184E0960;};
+		07832926F152AE48184E0960 = {isa = XCSwiftPackageProductDependency; productName = KolmanCore;};
+		2427D0ECC686C37FD4291FB6 = {isa = XCLocalSwiftPackageReference; relativePath = Core;};
+		E8E4FFBB286BA59E6C040EC3 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		204C258643A247C191E9B290 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (8ACE371AC9C3A8DCBA54434B,); runOnlyForDeploymentPostprocessing = 0;};
+		F1E4C7A124641C6201468B9C = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		B800C7B7DE758AE9585DDA4F = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		F204D3EA0D54FFF42BDFBEA6 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		0E75266863BF43F86FDD3B84 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		D2A57DC1D883FD21FB995169 = {isa = PBXNativeTarget; buildConfigurationList = 0D0096C4F895AD61BFC31D6E; buildPhases = (E8E4FFBB286BA59E6C040EC3, 204C258643A247C191E9B290, F1E4C7A124641C6201468B9C,); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (06B2F0BD778305D879FAE5AF,); name = KolmanGrains; packageProductDependencies = (07832926F152AE48184E0960,); productName = KolmanGrains; productReference = 0B8FE8C58B23D2288819C897; productType = "com.apple.product-type.application";};
+		7D5C009E4EB8BBC78647CAEC = {isa = PBXNativeTarget; buildConfigurationList = F5A22C696975455EDF59EE2D; buildPhases = (B800C7B7DE758AE9585DDA4F, F204D3EA0D54FFF42BDFBEA6, 0E75266863BF43F86FDD3B84,); buildRules = (); dependencies = (2254342BECCEAFBD04538E0A,); fileSystemSynchronizedGroups = (A69EFF1D0C0E6A23E776B196,); name = KolmanGrainsUITests; productName = KolmanGrainsUITests; productReference = 4AE80A3C4C72E619445B7552; productType = "com.apple.product-type.bundle.ui-testing";};
+		2254342BECCEAFBD04538E0A = {isa = PBXTargetDependency; target = D2A57DC1D883FD21FB995169; targetProxy = 431387EB7262E1CFC79B125E;};
+		431387EB7262E1CFC79B125E = {isa = PBXContainerItemProxy; containerPortal = 4DC844ABCCFC0D132D087C1C; proxyType = 1; remoteGlobalIDString = D2A57DC1D883FD21FB995169; remoteInfo = KolmanGrains;};
+		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {7D5C009E4EB8BBC78647CAEC = {TestTargetID = D2A57DC1D883FD21FB995169;};};}; buildConfigurationList = 9873F885523C5B8D7C91F5AE; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = FAD58DE7366495DB4650CFEF; minimizedProjectReferenceProxies = 1; packageReferences = (2427D0ECC686C37FD4291FB6,); preferredProjectObjectVersion = 77; productRefGroup = 86024CAD1E83101D97359D73; projectDirPath = ""; projectRoot = ""; targets = (D2A57DC1D883FD21FB995169, 7D5C009E4EB8BBC78647CAEC,);};
+		FA9139DD8B03E3F922556BF8 = {isa = XCBuildConfiguration; baseConfigurationReference = 011134986548F3458AA3E7E2; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug;};
+		FFE2104CCFAB79205AC64460 = {isa = XCBuildConfiguration; baseConfigurationReference = 011134986548F3458AA3E7E2; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; ENABLE_USER_SCRIPT_SANDBOXING = YES; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release;};
+		9873F885523C5B8D7C91F5AE = {isa = XCConfigurationList; buildConfigurations = (FA9139DD8B03E3F922556BF8, FFE2104CCFAB79205AC64460,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		72FB3ED29B4639D83EC5DB14 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Debug;};
+		191734982F22ABEBB64A1AE0 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_NAME = "$(TARGET_NAME)"; }; name = Release;};
+		0D0096C4F895AD61BFC31D6E = {isa = XCConfigurationList; buildConfigurations = (72FB3ED29B4639D83EC5DB14, 191734982F22ABEBB64A1AE0,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		B80F150CE879B8684BAF4B51 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.kolmangrains.app.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_TARGET_NAME = KolmanGrains; }; name = Debug;};
+		8918E05DD326D21CE5E3E50E = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.kolmangrains.app.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; TEST_TARGET_NAME = KolmanGrains; }; name = Release;};
+		F5A22C696975455EDF59EE2D = {isa = XCConfigurationList; buildConfigurations = (B80F150CE879B8684BAF4B51, 8918E05DD326D21CE5E3E50E,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C;
+}

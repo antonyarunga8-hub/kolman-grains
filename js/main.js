@@ -369,8 +369,9 @@
         /* Netlify answers 404 when the form is not registered, and stamps every
            response with x-nf-request-id. A plain web server can answer 200 to
            this request without storing anything, so a missing stamp is a failure:
-           the visitor must never be told an enquiry was sent when it was not. */
-        if (!res.ok || !res.headers.get('x-nf-request-id')) throw new Error('Form endpoint answered ' + res.status);
+           the visitor must never be told an enquiry was sent when it was not. The
+           platform server confirms with x-enquiry-reference instead. */
+        if (!res.ok || !(res.headers.get('x-nf-request-id') || res.headers.get('x-enquiry-reference'))) throw new Error('Form endpoint answered ' + res.status);
         const done = $('.form-success');
         form.hidden = true;
         done.hidden = false;

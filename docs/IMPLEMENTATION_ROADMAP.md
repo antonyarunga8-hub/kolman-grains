@@ -1,38 +1,31 @@
 # Roadmap
 
-## Done
+## Built
 
-- Shared header and footer, accessible menus, all pages rebuilt on one design system
-- Homepage, four product pages, About, Sustainability, Contact
-- Knowledge centre with 10 pieces, filters and sources
-- Real enquiry form with honest failure handling, live and delivering to the notification inbox
-- Licensed, credited, responsive images
-- SEO, security headers, 404, privacy notice
-- Automated checks and documentation
-
-## Before promoting the site
-
-| # | Needed | Who |
-|---|---|---|
-| 1 | Verified phone, email and address | Client |
-| 2 | Approval of the wording, above all mission, vision, capabilities and product descriptions, which are proposals | Client |
-| 3 | Confirmation that every product shown is actually sold | Client |
-| 4 | Trade mark check on "bubble dryer" | Client, with legal advice |
-| 5 | How long enquiries are kept, and the data protection contact | Client |
-
-## When the client supplies it
-
-| Item | Where it goes |
+| Area | State |
 |---|---|
-| Product data sheets | Specification tables, which hold no figures yet |
-| History, leadership, certificates, partners | About, Credentials section |
-| Testimonials with written consent | Homepage, before Stories and studies |
-| Real projects | Learn, as case studies |
-| Photographs of Kolman Grains equipment and staff | Replace the illustrative photographs |
-| Office location | Contact. A map embed needs a policy change; a plain link does not. |
-| Social accounts | Footer |
-| Company domain | See the deployment guide |
+| Website | Live since December 2026 |
+| API, database, sign-in, roles | Built and tested locally |
+| Admin: CRM, CMS, products, sourcing, purchasing, quotations, orders, stock, support, marketing, reports | Built and tested locally |
+| Customer area | Built and tested locally |
+| Marketing: strategy, 90-day plan, 120 creative files | Ready for the client's approval |
+| Android app | See [ANDROID_GUIDE.md](ANDROID_GUIDE.md) |
+| iOS app | Written, not compiled. Needs a Mac. |
 
-## Optional later
+## Next, in this order
 
-Analytics (needs a consent decision), newsletter, Swahili and French versions, CMS.
+| # | Step | Who | Needs |
+|---|---|---|---|
+| 1 | Approve publishing the platform | Client | A look at the deploy preview |
+| 2 | Open a PostgreSQL account and connect it | Client, developer | A provider, possibly paid |
+| 3 | Create accounts for named staff, half a day of training | Client, developer | Names and roles |
+| 4 | Supply the missing company information | Client | [CLIENT_INFORMATION_REGISTER.md](CLIENT_INFORMATION_REGISTER.md) |
+| 5 | Company domain and email sending | Client | Domain, email service |
+| 6 | Confirm products and publish them | Client | Data sheets |
+| 7 | Approve and start the 90-day programme, before 11 January 2027 or with new dates | Client | Social accounts |
+| 8 | Test Android on real phones, then Play Store | Developer, client | Phones, Google Play account |
+| 9 | Build and test iOS, then App Store | Developer, client | Mac, Apple account |
+
+## Worth adding later
+
+Two-step sign-in, delete-my-account, push alerts, campaign tags recorded with each enquiry, automatic posting where a network allows it, Swahili and French, analytics with a consent choice.

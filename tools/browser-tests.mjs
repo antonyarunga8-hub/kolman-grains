@@ -12,7 +12,7 @@ const axeSource = fs.readFileSync(createRequire(import.meta.url).resolve('axe-co
 const { server, state, url: BASE } = await start();
 const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH } : { channel: 'chrome' });
 const pages = listPages();
-const WIDTHS = [320, 375, 390, 430, 768, 1024, 1280, 1440, 1920];
+const WIDTHS = [320, 360, 375, 390, 430, 768, 1024, 1280, 1440, 1920];
 const results = [];
 
 const eq = (got, want, what) => { if (JSON.stringify(got) !== JSON.stringify(want)) throw new Error(`${what}: got ${JSON.stringify(got)}, expected ${JSON.stringify(want)}`); };

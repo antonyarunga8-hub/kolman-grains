@@ -10,7 +10,7 @@ import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { ROOT } from './sync.mjs';
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.md': 'text/plain; charset=utf-8' };
+export const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.md': 'text/plain; charset=utf-8' };
 
 export function parseNetlify() {
   const toml = fs.readFileSync(path.join(ROOT, 'netlify.toml'), 'utf8');
@@ -18,7 +18,8 @@ export function parseNetlify() {
   const val = (b, k) => new RegExp(`^\\s*${k} = "(.*)"`, 'm').exec(b)?.[1];
   const match = (p, url) => (p.endsWith('/*') ? url.startsWith(p.slice(0, -1)) || url === p.slice(0, -2) : url === p);
   return {
-    blocked: url => blocks.some(b => b.startsWith('redirects') && match(val(b, 'from'), url)),
+    // The deploy contains only what platform/build.mjs copies.
+    blocked: url => !/^\/((css|js|fonts|images|pages)\/.*|index(\.html)?|404(\.html)?|robots\.txt|sitemap\.xml|favicon\.svg)?$/.test(url),
     headers: url => Object.assign({}, ...blocks.filter(b => b.startsWith('headers') && match(val(b, 'for'), url))
       .map(b => Object.fromEntries([...b.split('[headers.values]')[1].matchAll(/^\s*([\w-]+) = "(.*)"/gm)].map(m => [m[1], m[2]]))))
   };
