@@ -64,8 +64,8 @@ ${Object.keys(log).length} JPEG pictures of the software running. \`node platfor
 
 - People, companies, quotations, orders, suppliers and tickets named TEST are test data in a throwaway database. They are not customers, sales or results.
 - The product list and the 90-day calendar are the real imports. Products stay hidden from visitors until the client confirms them.
-- "Pass" means that, when the picture was taken, the screen had no script error, no sideways scrolling, no broken picture and no automatic WCAG 2.2 AA finding. It does not prove the workflow behind it. That evidence is in [QA_REPORT.md](../docs/QA_REPORT.md).
-- Android pictures come from the real app code drawn by Robolectric against the real server. No phone or emulator was used.
+- For the website, admin and customer pictures, "Pass" means that, when the picture was taken, the screen had no script error, no sideways scrolling, no broken picture and no automatic WCAG 2.2 AA finding. It does not prove the workflow behind it. That evidence is in [QA_REPORT.md](../docs/QA_REPORT.md).
+- Android pictures come from the real app code drawn by Robolectric against the real server. For them "Pass" means the screen test that drew the picture passed. No automatic accessibility check ran on them, and no phone or emulator was used.
 - There are no iOS pictures. They need a Mac, see [IOS_GUIDE.md](../docs/IOS_GUIDE.md).
 
 ${Object.entries(groups).sort().map(([g, xs]) => `## ${g}\n\n| Screen | File | Viewport | Device | Commit | Date | Result |\n|---|---|---|---|---|---|---|\n${xs.sort((p, q) => p[0].localeCompare(q[0])).map(([f, x]) => `| ${x.name} | [${f.split('/').pop()}](${f}) | ${x.view} | ${x.device} | ${x.commit} | ${x.day} | ${x.result} |`).join('\n')}\n`).join('\n')}`);
