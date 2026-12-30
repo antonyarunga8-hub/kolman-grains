@@ -3,8 +3,9 @@
    Rows come back through to_jsonb so dates, numbers and money look the same in both. */
 import fs from 'node:fs';
 import path from 'node:path';
+import { ROOT } from '../../tools/sync.mjs';
 
-const DIR = path.resolve(import.meta.dirname, '../db');
+const DIR = path.join(ROOT, 'platform/db');
 const wrap = sql => (/^\s*(insert|update|delete)\b/i.test(sql) ? `with kg_row as (${sql}) select to_jsonb(kg_row) as j from kg_row` : `select to_jsonb(kg_row) as j from (${sql}) kg_row`);
 
 function api(query) {

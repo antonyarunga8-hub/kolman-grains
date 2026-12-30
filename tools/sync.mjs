@@ -7,7 +7,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+/* The project folder is the nearest one above that holds the site settings. Netlify merges this file into its functions, so a fixed "one folder up" is wrong there. */
+export function findRoot(from) {
+  for (let d = from; ; d = path.dirname(d)) { if (fs.existsSync(path.join(d, 'tools/site.config.json'))) return d; if (d === path.dirname(d)) throw new Error(`tools/site.config.json not found above ${from}`); }
+}
+export const ROOT = findRoot(path.dirname(fileURLToPath(import.meta.url)));
 export const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'tools/site.config.json'), 'utf8'));
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8').replace(/\r\n/g, '\n');
 const esc = s => s.replace(/&(?!\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');

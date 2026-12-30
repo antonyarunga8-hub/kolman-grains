@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROOT } from '../../tools/sync.mjs';
+import { ROOT, findRoot } from '../../tools/sync.mjs';
 import { build } from '../build.mjs';
 
 const toml = fs.readFileSync(path.join(ROOT, 'netlify.toml'), 'utf8');
@@ -21,6 +21,11 @@ test('every local file a built page asks for is in the build', async () => {
     }
   }
   fs.rmSync(out, { recursive: true }); assert.ok(seen > 300, `only ${seen} links seen`); assert.deepEqual([...missing], []);
+});
+
+test('server code finds its files when Netlify merges it into the function', () => {
+  assert.equal(findRoot(path.join(ROOT, 'netlify/functions')), ROOT);
+  for (const f of fs.readdirSync(path.join(ROOT, 'platform/server'))) assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'platform/server', f), 'utf8'), /import\.meta/, `${f} must use ROOT, its own location changes on Netlify`);
 });
 
 test('functions run from only the files Netlify packs', async () => {
