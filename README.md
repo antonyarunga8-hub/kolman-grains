@@ -1,56 +1,62 @@
-# Kolman Grains: corporate website
+# Kolman Grains
 
-Website for **Kolman Grains Engineering Ltd**: grain storage, monitoring, analysers and drying for African harvests.
+The business platform of **Kolman Grains Engineering Ltd**: public website, staff admin, customer area, Android and iOS apps, and marketing programme.
 
-Static HTML, CSS and JavaScript, hosted on Netlify. There is no build step and nothing to install to serve it.
+**Live website:** https://kolmangrains.netlify.app. Netlify publishes every push to `main`.
 
-**Live site:** https://kolmangrains.netlify.app (Netlify deploys every push to `main`)
+> **Status:** the website and its enquiry form are live. The platform runs locally and is tested, but it is not connected to a hosted database, so staff and customers cannot use it online yet. The iOS app has not been compiled. See [handover](docs/CLIENT_HANDOVER.md) and [QA report](docs/QA_REPORT.md).
 
-> **Status:** the website is live. It is not ready to promote until the open items in [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md) are closed. The enquiry form works: a test enquiry was delivered on 28 December 2026.
+## Run it
 
-## Preview
-
-Needs Node.js 20.11 or newer. No install is needed for the first two commands.
+Needs Node.js 20.11 or newer. The database runs inside Node; there is nothing else to install.
 
 ```
-node tools/serve.mjs       # http://127.0.0.1:8080, with Netlify's clean URLs, headers and 404 page
-node tools/sync.mjs        # after editing partials/, a page title or a description
+npm ci
+node platform/cli.mjs create-admin --name "Your Name" --email you@example.com
+node platform/cli.mjs dev          # http://localhost:8090, /admin/ and /account/
 ```
+
+`import-products` and `import-marketing` load the product list and the 90-day plan. For the website alone, without a database: `node tools/serve.mjs`.
 
 ## Test
 
 ```
-cd tools
-npm ci
-npm test                   # static checks, then 25 browser tests in installed Chrome
-npm run lighthouse         # writes to tools/reports/ (not committed)
+npm test                               # API, security, workflows, browser clicks, deployment, Swift models
+node platform/test/ui.mjs              # every admin and customer screen at three sizes
+cd tools && npm ci && npm test         # public website
+node platform/test/mobile.mjs :core:test :app:testDebugUnitTest      # Android, needs JDK 17 and SDK 35
+node platform/test/mobile.mjs --ios    # iOS, needs a Mac
 ```
+
+Tests use a throwaway database with records marked TEST. They never touch real data.
 
 ## Where things are
 
 | Path | What it is |
 |---|---|
-| `index.html`, `pages/`, `pages/articles/`, `404.html` | The pages. Edit them directly. |
-| `partials/` | Header and footer. Edit here, then run `sync.mjs`. |
-| `css/style.css`, `js/main.js` | All styles and behaviour |
-| `images/`, `fonts/` | Self-hosted photographs (three sizes each) and Inter |
-| `tools/` | Preview, sync and test scripts. Development only. |
-| `netlify.toml` | Security headers, caching, blocked paths |
+| `index.html`, `pages/`, `partials/`, `css/`, `js/`, `images/`, `fonts/` | Website |
+| `platform/` | API, database, admin, customer area, tests |
+| `netlify/functions/` | The API and timed jobs on Netlify |
+| `android/`, `ios/` | Native apps |
+| `marketing/` | Campaign plan and finished creative |
+| `screenshots/` | Pictures of the running software |
+| `tools/` | Website sync, preview and tests |
 | `docs/` | Documentation |
 
 ## Documentation
 
-- [Architecture](docs/PROJECT_ARCHITECTURE.md): why it stayed static, how pages and forms work
-- [Feature audit](docs/EXISTING_FEATURE_AUDIT.md): what v1.0 contained and what happened to it
-- [Roadmap](docs/IMPLEMENTATION_ROADMAP.md): done, and what is waiting on the client
-- [Design system](docs/DESIGN_SYSTEM.md)
-- [Content and assets](docs/CONTENT_AND_ASSET_INVENTORY.md): sources, claims to confirm, image licences
-- [QA report](docs/QA_REPORT.md): actual test results and what was not tested
-- [Deployment guide](docs/DEPLOYMENT_GUIDE.md)
-- [Environment configuration](docs/ENVIRONMENT_CONFIGURATION.md)
+**Start:** [Handover](docs/CLIENT_HANDOVER.md) · [Information the client owes](docs/CLIENT_INFORMATION_REGISTER.md) · [Roadmap](docs/IMPLEMENTATION_ROADMAP.md)
+
+**Use:** [Admin](docs/ADMIN_GUIDE.md) · [CRM](docs/CRM_GUIDE.md) · [Website editing](docs/CMS_GUIDE.md) · [Products](docs/PRODUCT_MANAGEMENT_GUIDE.md) · [Sourcing and purchasing](docs/SOURCING_AND_PROCUREMENT_GUIDE.md) · [Quotations and orders](docs/QUOTATION_AND_ORDER_GUIDE.md) · [Support](docs/CUSTOMER_SUPPORT_GUIDE.md)
+
+**Marketing:** [Strategy](docs/MARKETING_STRATEGY.md) · [Operations](docs/MARKETING_OPERATIONS_GUIDE.md) · [90-day plan](docs/90_DAY_CONTENT_PLAN.md) · [Creative files](docs/MARKETING_ASSET_INVENTORY.md)
+
+**Build:** [Architecture](docs/PROJECT_ARCHITECTURE.md) · [Decisions](docs/TECHNICAL_DECISIONS.md) · [Database](docs/DATABASE_SCHEMA.md) · [API](docs/API_DOCUMENTATION.md) · [Sign-in and permissions](docs/AUTHENTICATION_AND_PERMISSIONS.md) · [Website](docs/WEBSITE_GUIDE.md) · [Design system](docs/DESIGN_SYSTEM.md) · [Content sources](docs/CONTENT_AND_ASSET_INVENTORY.md) · [Android](docs/ANDROID_GUIDE.md) · [iOS](docs/IOS_GUIDE.md) · [Apps and the API](docs/MOBILE_API_INTEGRATION.md)
+
+**Run:** [Deployment](docs/DEPLOYMENT_GUIDE.md) · [Environment](docs/ENVIRONMENT_CONFIGURATION.md) · [Backup](docs/BACKUP_AND_RECOVERY.md) · [Security](docs/SECURITY_REVIEW.md) · [Privacy](docs/PRIVACY_AND_DATA_RETENTION.md) · [QA report](docs/QA_REPORT.md) · [Screenshots](docs/SCREENSHOT_INVENTORY.md) · [Feature audit](docs/EXISTING_FEATURE_AUDIT.md)
 
 ---
 
 **Developer:** Antony Arunga, [Arunga Studio](mailto:antonyarunga8@gmail.com)
 **Client:** Kolman Grains Engineering Ltd
-**Baseline:** v1.0 is commit `66d518a`
+**Baselines:** v1.0 is commit `66d518a`, the live website is `27aebaa`

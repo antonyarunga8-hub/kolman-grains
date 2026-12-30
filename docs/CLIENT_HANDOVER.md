@@ -11,7 +11,7 @@
 
 ## What works today, and what waits
 
-The website and its form work. The admin, customer area and Android sign-in **work on a computer but not on the internet yet**: they need a database that belongs to you. [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) has the steps.
+The website and its form work. The admin and customer area **work on a computer but not on the internet yet**: they need a database that belongs to you. The Android app can be installed but has nothing to connect to until then, and has not been tried on a phone. [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) has the steps.
 
 ## See it on a computer
 

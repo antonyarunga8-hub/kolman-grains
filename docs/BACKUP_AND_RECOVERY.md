@@ -24,7 +24,7 @@ Into an **empty** database only:
 node platform/cli.mjs restore D:/backups/kolman-2027-01-31.json.gz
 ```
 
-Everyone signs in again afterwards. A test backs up a full database, restores it and compares every table, on PGlite. It has not been run against a hosted database: rehearse it once after connecting, and then every three months.
+Everyone signs in again afterwards. A test backs up a full database, restores it and compares every table, on the embedded database and through the production driver. It has not been run against a hosted database: rehearse it once after connecting, and then every three months.
 
 ## If something goes wrong
 

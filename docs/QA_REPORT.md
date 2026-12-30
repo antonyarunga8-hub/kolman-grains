@@ -1,43 +1,77 @@
 # QA report
 
-Run on 27 December 2026 on Windows 11 with Node.js 26.15.0 and Chrome 159, against the **local preview**, which applies the headers and blocked paths from `netlify.toml`. Checks on the live site are listed separately below.
+Run on 29 and 30 December 2026 on Windows 11 with Node.js 26.15.0, Chrome 159 and JDK 17. Everything ran **on one computer with test data**. The platform has not been deployed, so nothing here describes it online.
 
 ## Results
 
-| Check | Result |
-|---|---|
-| Static checks (`npm run check`) | Pass: 23 pages, 1,404 links, 105 images |
-| Browser tests (`npm test`) | Pass: 25 of 25 |
-| axe-core, WCAG 2.2 A and AA plus best practice | No violations on 23 pages at 1440px and 375px, or with menus open, form errors showing and each hero tab selected |
-| `npm install` audit | 0 known vulnerabilities |
-| External links | 36 of 38 opened, some on a second try. `oar.icrisat.org/9616` timed out and the Uganda National Bureau of Standards PDF refused the automated request. Open those two by hand. |
+| Check | Command | Result |
+|---|---|---|
+| API, security, workflows, clicks, deployment files, Swift models | `npm test` | Pass: 39 of 39 |
+| Security and workflows through the production database driver | `KG_TEST_DRIVER=pg node --test` with the two files | 28 of 29 at first. The backup test failed, was fixed and then passed on its own. |
+| Every admin and customer screen at 360, 768 and 1440px | `node platform/test/ui.mjs` | Pass: 246 screens, no script error, overflow, broken picture or axe finding |
+| Website, static | `npm run check` in `tools/` | Pass: 23 pages, 1,404 links, 105 images |
+| Website in Chrome at ten widths, 320 to 1920px | `npm test` in `tools/` | Pass: 25 of 25 |
+| Android client, 12 alone and 5 against the server | `node platform/test/mobile.mjs :core:test` | Pass: 17 of 17 |
+| Android screens, drawn on the computer | `node platform/test/mobile.mjs :app:testDebugUnitTest`, and once without a server | Pass: 4 of 4 |
+| Android lint | `./gradlew :app:lintDebug` | 0 errors, 28 warnings, nearly all "a newer library exists" |
+| Android builds | `./gradlew :app:assembleDebug :app:assembleRelease` | Debug APK 11.5 MB, signature valid. Release APK 2.2 MB, unsigned. |
+| iOS | | **Not compiled.** Only its models and addresses are checked against real answers. |
 
-### What the browser tests cover
+### What the server tests prove
 
-- All 23 pages at 320, 375, 390, 430, 768, 1024, 1280, 1440 and 1920px: no sideways scrolling, nothing outside the screen, controls at least 24px
-- 200% zoom and wider text spacing
-- No console errors, policy violations, failed requests, third-party requests or broken images
-- Menus by mouse, keyboard and touch; focus return; skip link; sticky header; anchors
-- Hero tabs, content tabs, carousel, counters, Learn filters
-- Form: required and invalid fields, exact data posted, success, unregistered form (404), a server that answers 200 without storing, offline, slow server, double click, prefilled links
-- No JavaScript, and reduced motion
-- 404 page, clean addresses, blocked paths, security headers
+- Every route against every role: visitors, customers and 12 staff roles reach only what their permissions say
+- A customer cannot read another customer's records, internal notes or unreleased quotations
+- Enquiry to lead to quotation to acceptance to order to delivery
+- Sourcing request to supplier quotations to approval to purchase order to goods received
+- Website page from draft to review, approval, schedule, publication and rollback, checked on the built page
+- Products hidden until confirmed. Campaign to manual publication to typed-in results. Ticket to resolution.
+- Every report runs, exports and matches the records
+- Backup restored into an empty database, files included
+- Uploads judged by content, links that work once, blocked password guessing, an audit log that cannot be changed
 
-### Lighthouse
+### Lighthouse, public website
 
-Local, simulated throttling, median of three runs. Lab results, not field Core Web Vitals.
+Local, simulated throttling, median of three runs, with nothing else running. Lab results, not real visitors.
 
-| Page | Mobile performance | LCP | CLS | TBT | Desktop performance |
-|---|---|---|---|---|---|
-| Home | 96 | 1.66s | 0 | 230ms | 100 |
-| Grain Storage | 99 | 1.51s | 0 | 144ms | 100 |
-| Learn | 95 | 1.89s | 0 | 254ms | 100 |
-| Contact | 100 | 0.76s | 0 | 67ms | 100 |
-| Hermetic bag guide | 100 | 0.76s | 0 | 88ms | 100 |
+| Page | Mobile | LCP | CLS | Desktop |
+|---|---|---|---|---|
+| Home | 99 | 1.66s | 0 | 100 |
+| Grain Storage | 100 | 1.51s | 0 | 100 |
+| Learn | 98 | 2.18s | 0 | 100 |
+| Contact | 100 | 0.75s | 0 | 100 |
+| Hermetic bag guide | 99 | 0.75s | 0 | 100 |
 
-Accessibility, best practices and SEO scored 100 on all five pages in both modes. Some runs failed with a Chrome trace error (`NO_NAVSTART`); they contained no data and were repeated automatically.
+Accessibility, best practices and SEO are 100 on all five. A run while the computer was busy gave 87 to 96 on mobile, so slow phones will score lower than this table.
 
 ## Defects found by testing and fixed
+
+| Defect | Fix |
+|---|---|
+| Backup asked for a second connection while holding the first, so it could wait forever on the production driver | Uses one connection |
+| The deployed function would have missed a file it reads | Listed in `netlify.toml`, with a test |
+| The build left out two site icons | Copied, with a test |
+| A half-written article could be lost by clicking away | Asks first |
+| When a session ended, the sign-in form was replaced by an error | Sign-in stays |
+| Fast clicking in the customer area could show the wrong page | Screens are drawn in turn |
+| "Ask for changes" was the main button when reviewing | Approve comes first |
+| Apps showed yesterday's date for things done just after midnight | Uses the reader's own day |
+
+## Not tested
+
+- **Hosted PostgreSQL.** The production driver was tested over the PostgreSQL protocol against the embedded database, not against a provider, with its encryption, pooling and limits.
+- **Netlify Functions and bundling.** The function files were loaded and called locally. The npm registry could not be reached, so Netlify's own bundler and `npm audit` were not run for the platform.
+- **Sending email.** No service is connected.
+- **Phones.** Android ran on no phone or emulator. The smaller release build was never opened. iOS was not compiled.
+- Firefox, Safari, screen readers. axe finds only some problems, so this is no claim of full WCAG 2.2 AA conformance.
+- Many people at once, and very large amounts of data
+- An independent security test
+- Accuracy of technical advice by a grain specialist
+
+Known small limit: the server counts days in UTC, so "overdue" and "expired" change at 03:00 in Kenya.
+
+## Earlier: the first website, 27 and 28 December 2026
+
+### Defects found on the first website
 
 | Defect | Fix |
 |---|---|
@@ -49,7 +83,7 @@ Accessibility, best practices and SEO scored 100 on all five pages in both modes
 | Focus could miss a menu opened a moment earlier when reduced motion was on | Panel becomes focusable immediately |
 | Alerts table cut off at desktop width | Given the full page width |
 
-## Live site, after deploying `8e5fc2e` on 27 December 2026
+### Live site, after deploying `8e5fc2e` on 27 December 2026
 
 | Check | Result |
 |---|---|
@@ -63,16 +97,7 @@ Accessibility, best practices and SEO scored 100 on all five pages in both modes
 
 `/readme.md` in lower case is still served, because Netlify ignores letter case for files but not for redirects. The file holds nothing private.
 
-## Confirmed on the live host before deploying
+### Confirmed on the live host before deploying
 
 - Posting an unregistered form name to the current site returns 404 with `x-nf-request-id`, which the form relies on to detect failure.
 - v1.0 served `README.md` and `_navbar-reference.html` to the public.
-
-## Not tested
-
-- Replying to a notification email, which should go to the visitor
-- Live performance, and the live site at phone sizes
-- Firefox, Safari and physical phones. Phone checks used Chrome with a small screen and touch.
-- Screen readers. axe finds only some accessibility problems, so this is not a claim of full WCAG 2.2 AA conformance.
-- Field Core Web Vitals, which need real visitors
-- Accuracy of technical advice by a grain specialist

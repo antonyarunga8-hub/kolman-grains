@@ -1,6 +1,6 @@
 # Client information register
 
-What the company still has to supply. The live list is in the admin under Settings > Client information needed; record the answer and evidence there. Status of every item on 29 December 2026: **outstanding**, no evidence received. Responsible: **the client**, unless stated.
+What the company still has to supply. Items 1 to 16 are also in the admin under Settings > Client information needed, where the answer and evidence are recorded. Status of every item on 30 December 2026: **outstanding**, no evidence received. Responsible: **the client**, unless stated.
 
 | # | Information | Why it is needed | Until then |
 |---|---|---|---|
@@ -20,8 +20,7 @@ What the company still has to supply. The live list is in the admin under Settin
 | 14 | Social media accounts | Publishing the programme | Posts are prepared, not published |
 | 15 | Company photographs and video | Real installations, reels | Credited pictures of other places, captioned |
 | 16 | Staff names, emails and roles | Accounts | Only the first administrator |
-| 17 | Relationship to other companies named in early material, if any | Avoiding a false claim | Not mentioned |
-| 18 | App identifier `com.kolmangrains.app` | Permanent after the first store upload | Apps are not submitted |
+| 17 | App identifier `com.kolmangrains.app` | Permanent after the first store upload | Apps are not submitted |
 
 ## Accounts the client must open
 
