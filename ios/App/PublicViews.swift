@@ -7,7 +7,7 @@ struct HomeView: View {
     @Environment(Kolman.self) private var k; @Environment(Links.self) private var links
     var body: some View {
         Loading(load: { (ranges: try await k.ranges(), guides: try await k.guides()) }) { d, _ in
-            HStack(spacing: 10) { Text("KG").font(.kgHeading).foregroundStyle(.white).padding(10).background(Color.brand, in: .rect(cornerRadius: 6)); VStack(alignment: .leading, spacing: 0) { Text("KOLMAN").font(.kgTag); Text("GRAINS").font(.kgTag).foregroundStyle(Color.orangeInk) } }.accessibilityElement(children: .ignore).accessibilityLabel("Kolman Grains")
+            Image("Logo").accessibilityLabel("Kolman Grains")
             SavedNote(copy: d.ranges); if !k.outbox.isEmpty { OutboxView() }
             Display("Good grain, months after harvest"); Text("Drying, testing, storage and monitoring, matched to your crop and your site.").foregroundStyle(Color.inkSoft)
             Button("Send an enquiry") { links.go(.enquiry(interest: "", subject: "", about: "")) }.buttonStyle(.accent)

@@ -30,7 +30,7 @@ export async function serve(db, { port = 0, log } = {}) {
       if (p === '/sitemap.xml') return send(200, sitemap(s.pages), TYPES['.xml']);
       if (/^\/(admin|account)(\/|$)/.test(p)) { if (!path.extname(p)) p = p.replace(/^\/(admin|account).*$/, '/$1/index.html'); const f = path.join(ROOT, 'platform', p); if (f.startsWith(path.join(ROOT, 'platform')) && fs.existsSync(f)) return send(200, fs.readFileSync(f), TYPES[path.extname(f)]); }
       else { const k = p.slice(1); const page = [k, `${k}.html`, k ? `${k.replace(/\/$/, '')}/index.html` : 'index.html'].find(x => Object.hasOwn(s.pages, x)); if (page) return send(200, s.pages[page], TYPES['.html']);
-        const f = path.join(ROOT, p); if (/^\/(css|js|fonts|images)\/|^\/(robots\.txt|favicon\.\w+|site\.webmanifest)$/.test(p) && f.startsWith(ROOT) && fs.existsSync(f) && fs.statSync(f).isFile()) return send(200, fs.readFileSync(f), TYPES[path.extname(f)] || 'application/octet-stream'); }
+        const f = path.join(ROOT, p); if (/^\/(css|js|fonts|images)\/|^\/(robots\.txt|favicon(-32)?\.\w+|apple-touch-icon\.png)$/.test(p) && f.startsWith(ROOT) && fs.existsSync(f) && fs.statSync(f).isFile()) return send(200, fs.readFileSync(f), TYPES[path.extname(f)] || 'application/octet-stream'); }
       send(404, s.pages['404.html'], TYPES['.html']);
     } catch (e) { (log || console.error)(e); if (!res.headersSent) res.writeHead(500); res.end(); }
   });

@@ -12,7 +12,7 @@ export async function build(db, out = path.join(ROOT, 'dist')) {
   fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
   for (const d of ['css', 'js', 'fonts', 'images']) fs.cpSync(path.join(ROOT, d), path.join(out, d), { recursive: true });
   fs.copyFileSync(path.join(ROOT, 'robots.txt'), path.join(out, 'robots.txt'));
-  for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(path.join(ROOT, f), path.join(out, f));
+  for (const f of ['favicon.ico', 'favicon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(path.join(ROOT, f), path.join(out, f));
   fs.cpSync(path.join(ROOT, 'platform/admin'), path.join(out, 'admin'), { recursive: true });
   fs.cpSync(path.join(ROOT, 'platform/account'), path.join(out, 'account'), { recursive: true });
   const site = db ? await loadSite(db) : { items: [], products: [], specs: [], docs: [], media: new Map(), redirects: [] }; const pages = buildSite(site);

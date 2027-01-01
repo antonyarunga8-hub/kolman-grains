@@ -22,13 +22,18 @@ export async function world() {
   await a.ok('POST', '/tasks', { title: 'TEST call the cooperative', assignee_id: a.id, due_on: plus(1), priority: 'high' }); await a.ok('POST', '/notes', { entity: 'leads', entity_id: 1, body: 'TEST note' }); await a.ok('POST', '/files', fileForm({ category: 'customer', visibility: 'customer', customer_id: c.customerId }, 'TEST document.png'));
   return { t, a, c, ids: { quotation: q1.id, order: o, supplier: s1.id, sourcing: r.id, po: po.id, ticket: k.id, product: p.id } };
 }
+/* No test records: the real product list, page content and marketing plan, and one neutral account to sign in with. */
+export async function cleanWorld() {
+  const t = await setup(); const a = await t.login('super_admin', 'local.administrator'); await t.db.exec(`update users set name = 'Local administrator', email = 'admin@localhost' where id = $1`, [a.id]); a.email = 'admin@localhost';
+  await importProducts(t.db); await (await import('../../marketing/import.mjs')).importMarketing(t.db); return { t, a };
+}
 export async function browser() { return chromium.launch({ channel: 'chrome' }); }
 export async function signIn(page, url, email, to = '/admin/') { await page.goto(url + to); await page.fill('input[name=email]', email); await page.fill('input[name=password]', PASSWORD); await page.click('button[type=submit]'); await page.waitForSelector('main .page-head'); }
 export async function open(page, hash) {
   await page.evaluate(x => new Promise(done => { if (location.hash === x || (location.hash === '' && x === '#')) return done(); window.addEventListener('hashchange', () => done(), { once: true }); location.hash = x; }), hash);
   await page.waitForFunction(() => { const m = document.querySelector('main'); return !m.hasAttribute('aria-busy') && m.querySelector('h1, .empty--bad'); }, null, { timeout: 15000 }); await page.waitForLoadState('networkidle'); }
 export const audit = async (page, name, problems) => {
-  const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); if (over > 0) problems.push(`${name}: scrolls sideways by ${over}px`); if (await page.$('main .empty--bad')) problems.push(`${name}: ${await page.textContent('main .empty--bad')}`);
+  const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); if (over > 0) problems.push(`${name}: scrolls sideways by ${over}px`); const bad = await page.evaluate(() => document.querySelector('main .empty--bad')?.textContent); if (bad) problems.push(`${name}: ${bad}`);
   await page.evaluate(f => window.axe || new Promise(r => { r(f); }), 0); if (!(await page.evaluate(() => !!window.axe))) await page.evaluate((await import('node:fs')).readFileSync(axe, 'utf8')); const v = await page.evaluate(async () => (await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] })).violations.map(x => `${x.id} (${x.nodes.length}) ${x.nodes[0].target} ${x.nodes[0].failureSummary.split('\n')[1] || ''}`)); for (const x of v) problems.push(`${name}: ${x}`);
 };
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {

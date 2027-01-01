@@ -83,7 +83,9 @@ for (const [page, html] of Object.entries(pages)) {
 
 const credits = JSON.parse(fs.readFileSync(path.join(ROOT, 'images/credits.json'), 'utf8'));
 const credited = new Set(credits.map(c => c.name));
-usedImages.forEach(n => { if (!credited.has(n)) fail('images', `${n} is used without a credit`); });
+// images/brand holds our own drawings (tools/brand.mjs). Everything else needs a credit.
+const own = new Set(fs.readdirSync(path.join(ROOT, 'images/brand')));
+usedImages.forEach(n => { if (!own.has(n) && !credited.has(n)) fail('images', `${n} is used without a credit`); });
 credited.forEach(n => { if (!usedImages.has(n)) fail('images', `${n} is credited but not used`); });
 credits.forEach(c => { if (/NC|ND/.test(c.licence)) fail('images', `${c.name} has a licence that bars commercial use or changes`); });
 

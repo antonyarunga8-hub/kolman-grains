@@ -1,5 +1,7 @@
 /* In-app notifications are stored at once. Emails go to an outbox and are sent by the
    jobs runner, if a provider is configured. Without one they stay "held", never "sent". */
+import { config } from '../../tools/sync.mjs';
+
 const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
 export const emailConfigured = () => !!(process.env.RESEND_API_KEY && process.env.EMAIL_FROM);
 
@@ -39,11 +41,14 @@ export async function sendOutbox(db, send = sendWithResend) {
   }
   return { sent, failed };
 }
+const esc = s => String(s).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
+/* The plain text stays the message; this is the same text under the logo. */
+export const emailHtml = (text, site = process.env.PUBLIC_URL || config.siteUrl) => `<!doctype html><html lang="en"><body style="margin:0;padding:24px;background:#F5F5F5;font-family:Inter,Arial,sans-serif;color:#1A1A1A"><div style="max-width:560px;margin:0 auto;padding:28px;background:#FFFFFF;border-top:4px solid #1A5C2B"><img src="${esc(site)}/images/brand/kolman-grains-email.png" width="200" alt="Kolman Grains" style="display:block;border:0;height:auto"><p style="margin:24px 0 0;font-size:16px;line-height:1.55;white-space:pre-line">${esc(text).replace(/https?:\/\/[^\s<&]+(?:&#38;[^\s<&]+)*/g, u => `<a href="${u}" style="color:#1A5C2B">${u}</a>`)}</p></div></body></html>`;
 async function sendWithResend(m) {
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST', signal: AbortSignal.timeout(10000),
     headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, 'Content-Type': 'application/json', 'Idempotency-Key': `outbox-${m.id}` },
-    body: JSON.stringify({ from: process.env.EMAIL_FROM, to: [m.to_email], subject: m.subject, text: m.body })
+    body: JSON.stringify({ from: process.env.EMAIL_FROM, to: [m.to_email], subject: m.subject, text: m.body, html: emailHtml(m.body) })
   });
   if (!r.ok) throw new Error(`Email provider answered ${r.status}`);
 }

@@ -32,6 +32,7 @@ function metaBlock(page, html, root) {
   return [
     noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${publicUrl(page)}">`,
     '<meta name="theme-color" content="#0D1B0F">',
+    `<link rel="icon" href="${root}favicon.ico" sizes="48x48">`,
     `<link rel="icon" href="${root}favicon.svg" type="image/svg+xml">`,
     `<link rel="icon" href="${root}favicon-32.png" type="image/png" sizes="32x32">`,
     `<link rel="apple-touch-icon" href="${root}apple-touch-icon.png">`,

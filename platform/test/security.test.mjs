@@ -114,3 +114,8 @@ test('odd input gives a clear answer, never a crash', async () => {
 test('the audit log cannot be altered', async () => {
   await assert.rejects(t.db.exec('delete from audit_events')); await assert.rejects(t.db.exec(`update audit_events set action = 'x'`)); assert.equal((await admin.call('DELETE', '/audit_events/1')).status, 403); assert.equal((await editor.call('GET', '/audit_events')).status, 403);
 });
+
+test('branded email carries the logo and never runs what people typed', async () => {
+  const { emailHtml } = await import('../server/notify.mjs'); const h = emailHtml('Hello <script>x</script> "A&B"\nhttps://site.test/account/?a=1&b=2', 'https://site.test');
+  assert.match(h, /<img src="https:\/\/site\.test\/images\/brand\/kolman-grains-email\.png"/); assert.doesNotMatch(h, /<script/); assert.match(h, /<a href="https:\/\/site\.test\/account\/\?a=1&#38;b=2"/);
+});

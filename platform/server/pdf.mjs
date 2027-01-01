@@ -1,4 +1,5 @@
 import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
+import { LOGO } from './brand.mjs';
 
 const hex = h => rgb(...[1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255));
 const GREEN = hex('#1A5C2B'); const ORANGE = hex('#E87722'); const INK = hex('#0D1B0F'); const GREY = hex('#5A665C'); const LINE = hex('#DCE1DC'); const PALE = hex('#F5F5F5');
@@ -13,8 +14,7 @@ async function open(title, landscape) {
   const size = landscape ? [H, W] : [W, H]; const o = { doc, font, bold, w: size[0], h: size[1], y: 0, page: null };
   o.add = () => {
     o.page = doc.addPage(size); o.y = o.h - M;
-    o.page.drawRectangle({ x: M, y: o.y - 22, width: 26, height: 26, color: GREEN }); o.page.drawText('KG', { x: M + 5, y: o.y - 13, size: 11, font: bold, color: rgb(1, 1, 1) });
-    o.page.drawText('KOLMAN', { x: M + 34, y: o.y - 8, size: 13, font: bold, color: GREEN }); o.page.drawText('GRAINS', { x: M + 34, y: o.y - 21, size: 10, font: bold, color: ORANGE });
+    for (const p of LOGO.paths) o.page.drawSvgPath(p.d, { x: M, y: o.y + 4, scale: 30 / LOGO.height, color: hex(p.fill) });
     o.y -= 48; o.page.drawLine({ start: { x: M, y: o.y }, end: { x: o.w - M, y: o.y }, thickness: 1, color: LINE }); o.y -= 24;
   };
   o.room = n => { if (o.y - n < M + 24) { o.add(); return true; } return false; };

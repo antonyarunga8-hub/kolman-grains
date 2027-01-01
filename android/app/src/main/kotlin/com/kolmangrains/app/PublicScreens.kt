@@ -1,5 +1,7 @@
 package com.kolmangrains.app
 
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.Image
 import android.net.Uri
 import androidx.compose.material3.FilterChip
 import androidx.compose.foundation.background
@@ -41,7 +43,7 @@ import com.kolmangrains.core.*
 @Composable fun HomeScreen(nav: Nav) {
     val m = loadModel("home") { nav.k.ranges() to nav.k.guides() }; val waiting by nav.k.waiting.collectAsStateWithLifecycle()
     Loading(m) { (ranges, guides) ->
-        item { Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) { Text("KG", Modifier.background(Green, MaterialTheme.shapes.small).padding(horizontal = 9.dp, vertical = 9.dp), color = androidx.compose.ui.graphics.Color.White, style = MaterialTheme.typography.headlineSmall); Column { Text("KOLMAN", style = MaterialTheme.typography.titleSmall); Text("GRAINS", color = OrangeInk, style = MaterialTheme.typography.titleSmall) } } }
+        item { Image(painterResource(R.drawable.logo), "Kolman Grains", Modifier.height(32.dp)) }
         saved(ranges)
         if (waiting > 0) item { OutboxNote(nav) }
         item { Text("Good grain, months after harvest", style = MaterialTheme.typography.headlineLarge); Text("Drying, testing, storage and monitoring, matched to your crop and your site.", Modifier.padding(top = 8.dp), color = InkSoft) }
