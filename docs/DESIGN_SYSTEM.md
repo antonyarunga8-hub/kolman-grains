@@ -1,5 +1,7 @@
 # Design system
 
+For the logo, its versions and rules, see [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md).
+
 Everything is in `css/style.css`, in 16 numbered sections. Tokens are at the top.
 
 ## Colour

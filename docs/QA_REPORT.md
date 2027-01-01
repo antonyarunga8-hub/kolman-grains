@@ -1,5 +1,31 @@
 # QA report
 
+## Logo and new screenshots, 1 January 2027
+
+Run on the same computer after the logo went into every interface.
+
+| Check | Result |
+|---|---|
+| `npm test`: API, security, workflows, clicks, deployment, Swift models, branded email | Pass: 41 of 41 |
+| `node platform/test/ui.mjs`: admin and customer screens at 360, 768 and 1440px | Pass: 246 screens, no problems |
+| `npm test` in `tools/`: website files, and Chrome at 320, 360, 375, 390, 430, 768, 1024, 1280, 1440 and 1920px | Pass: 23 pages, 1,404 links, 151 images, 26 of 26 browser tests |
+| Android: client tests, screen tests, lint, debug build | Pass: 17 of 17 and 3 of 3, build successful |
+| `node marketing/render.mjs` | 120 files, 0 layout problems |
+| Quotation PDF, and ten creative files, looked at by eye | Logo correct |
+| iOS | Not compiled |
+
+The enquiry form was tested on a local copy only: it checks the answers, explains what is missing, and reports a failed sending honestly. No message was sent to the live form, which was last proved to work on 28 December 2026.
+
+| Defect found | Fix |
+|---|---|
+| The new logo made the header 19px too wide at 320px | Smaller below 360px |
+| The footer logo had a pale box behind it that hid the white lettering. Found by looking, not by a test. | Box removed, and a test added |
+| The screen check could stop with a timeout instead of naming an error | Reads the error in one step |
+
+The computer was short of memory during these runs. One website run crashed for that reason and passed when repeated. Lighthouse was not repeated, because a busy computer gives wrong scores.
+
+# First full test of the platform
+
 Run on 29 and 30 December 2026 on Windows 11 with Node.js 26.15.0, Chrome 159 and JDK 17. Everything ran **on one computer with test data**. The platform has not been deployed, so nothing here describes it online.
 
 ## Results

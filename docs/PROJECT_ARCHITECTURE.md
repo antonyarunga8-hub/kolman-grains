@@ -34,7 +34,8 @@ flowchart LR
 | `netlify/functions/` | The same API and jobs, on Netlify |
 | `marketing/` | Campaign plan, creative renderer, finished assets |
 | `android/`, `ios/` | Native apps |
-| `tools/` | Website sync and test scripts |
+| `tools/` | Website sync and test scripts, and `brand.mjs`, which writes every logo file |
+| `assets/` | Master brand files and screenshots. Not published. |
 
 ## How the main paths work
 

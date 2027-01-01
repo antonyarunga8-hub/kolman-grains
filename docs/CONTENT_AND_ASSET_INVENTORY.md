@@ -77,7 +77,20 @@ All come from Wikimedia Commons under licences that allow commercial use. None s
 | `sorghum-weighing` | Researchers weighing sorghum, Burkina Faso | Rik Schuiling / TropCrop-TCS | CC BY-SA 4.0 |
 | `maize-shelling` | Hands shelling maize into a basket, Malawi | Kate Holt/AusAID | CC BY 2.0 |
 
-`images/social-share.jpg` is built from `maize-store`. Each other image has 480, 960 and 1600 pixel versions.
+`images/social-share.jpg` is built from `maize-store` and our logo, so it stays under CC BY-SA 4.0. Each other image has 480, 960 and 1600 pixel versions.
 
 **Font:** Inter, SIL Open Font License, in `fonts/Inter-LICENSE.txt`.
 **Icons and the silo diagram:** drawn for this site.
+
+## Logo and brand files
+
+Drawn for this project in `tools/brand.mjs`. No stock art, traced logo or image generator was used. The lettering is outlined from Inter ExtraBold and SemiBold, which the SIL Open Font License allows in a logo. The client has not approved it yet, and no trade mark search has been done.
+
+| Place | What is there |
+|---|---|
+| `assets/brand/` | Master set: logos, icons, favicons, preview |
+| `images/brand/` | The five files the website, admin and email use |
+| `marketing/assets/` | 120 creative files carrying the logo, listed in [MARKETING_ASSET_INVENTORY.md](MARKETING_ASSET_INVENTORY.md) |
+| `assets/system-snapshots/` | Screenshots, listed in [SCREENSHOT_INVENTORY.md](SCREENSHOT_INVENTORY.md) |
+
+Screenshots of the website include the photographs above, under the same licences.
