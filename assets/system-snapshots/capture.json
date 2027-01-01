@@ -1,0 +1,1074 @@
+{
+ "android/android-dashboard.jpg": {
+  "name": "Dashboard",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-enquiry-errors.jpg": {
+  "name": "Enquiry errors",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-enquiry.jpg": {
+  "name": "Enquiry",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-guide.jpg": {
+  "name": "Guide",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-guides.jpg": {
+  "name": "Guides",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-home.jpg": {
+  "name": "Home",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-leads-empty.jpg": {
+  "name": "Leads empty",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-login.jpg": {
+  "name": "Login",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-product-item.jpg": {
+  "name": "Product item",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-product-range.jpg": {
+  "name": "Product range",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-products.jpg": {
+  "name": "Products",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "android/android-records.jpg": {
+  "name": "Records",
+  "view": "411 x 891 dp",
+  "device": "Robolectric, Android 14 graphics (not a phone or emulator)",
+  "commit": "2d757e7",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/homepage-desktop.jpg": {
+  "name": "Homepage, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/homepage-full-desktop.jpg": {
+  "name": "Homepage, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/product-grain-storage-desktop.jpg": {
+  "name": "Product range: grain storage, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/product-grain-storage-full-desktop.jpg": {
+  "name": "Product range: grain storage, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/product-grain-monitoring-desktop.jpg": {
+  "name": "Product range: grain monitoring",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/product-grain-analysers-desktop.jpg": {
+  "name": "Product range: grain analysers",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/product-grain-drying-desktop.jpg": {
+  "name": "Product range: grain drying",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/about-desktop.jpg": {
+  "name": "About",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/sustainability-desktop.jpg": {
+  "name": "Sustainability",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/learn-desktop.jpg": {
+  "name": "Learn",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/article-desktop.jpg": {
+  "name": "Learn article",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/contact-desktop.jpg": {
+  "name": "Contact and enquiry form, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/contact-full-desktop.jpg": {
+  "name": "Contact and enquiry form, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/privacy-desktop.jpg": {
+  "name": "Privacy notice",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/image-credits-desktop.jpg": {
+  "name": "Image credits",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/not-found-desktop.jpg": {
+  "name": "Page not found",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/footer-desktop.jpg": {
+  "name": "Footer",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/contact-errors-desktop.jpg": {
+  "name": "Enquiry form with missing answers",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/desktop/customer-login-desktop.jpg": {
+  "name": "Customer sign-in",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/homepage-tablet.jpg": {
+  "name": "Homepage, first view",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/homepage-full-tablet.jpg": {
+  "name": "Homepage, whole page",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/product-grain-storage-tablet.jpg": {
+  "name": "Product range: grain storage, first view",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/product-grain-storage-full-tablet.jpg": {
+  "name": "Product range: grain storage, whole page",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/product-grain-monitoring-tablet.jpg": {
+  "name": "Product range: grain monitoring",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/product-grain-analysers-tablet.jpg": {
+  "name": "Product range: grain analysers",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/product-grain-drying-tablet.jpg": {
+  "name": "Product range: grain drying",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/about-tablet.jpg": {
+  "name": "About",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/sustainability-tablet.jpg": {
+  "name": "Sustainability",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/learn-tablet.jpg": {
+  "name": "Learn",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/article-tablet.jpg": {
+  "name": "Learn article",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/contact-tablet.jpg": {
+  "name": "Contact and enquiry form, first view",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/contact-full-tablet.jpg": {
+  "name": "Contact and enquiry form, whole page",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/privacy-tablet.jpg": {
+  "name": "Privacy notice",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/image-credits-tablet.jpg": {
+  "name": "Image credits",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/not-found-tablet.jpg": {
+  "name": "Page not found",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/footer-tablet.jpg": {
+  "name": "Footer",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/contact-errors-tablet.jpg": {
+  "name": "Enquiry form with missing answers",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/tablet/customer-login-tablet.jpg": {
+  "name": "Customer sign-in",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/homepage-mobile.jpg": {
+  "name": "Homepage, first view",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/homepage-full-mobile.jpg": {
+  "name": "Homepage, whole page",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/product-grain-storage-mobile.jpg": {
+  "name": "Product range: grain storage, first view",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/product-grain-storage-full-mobile.jpg": {
+  "name": "Product range: grain storage, whole page",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/product-grain-monitoring-mobile.jpg": {
+  "name": "Product range: grain monitoring",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/product-grain-analysers-mobile.jpg": {
+  "name": "Product range: grain analysers",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/product-grain-drying-mobile.jpg": {
+  "name": "Product range: grain drying",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/about-mobile.jpg": {
+  "name": "About",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/sustainability-mobile.jpg": {
+  "name": "Sustainability",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/learn-mobile.jpg": {
+  "name": "Learn",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/article-mobile.jpg": {
+  "name": "Learn article",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/contact-mobile.jpg": {
+  "name": "Contact and enquiry form, first view",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/contact-full-mobile.jpg": {
+  "name": "Contact and enquiry form, whole page",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/privacy-mobile.jpg": {
+  "name": "Privacy notice",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/image-credits-mobile.jpg": {
+  "name": "Image credits",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/not-found-mobile.jpg": {
+  "name": "Page not found",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/footer-mobile.jpg": {
+  "name": "Footer",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/navigation-mobile.jpg": {
+  "name": "Open menu",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/contact-errors-mobile.jpg": {
+  "name": "Enquiry form with missing answers",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "website/mobile/customer-login-mobile.jpg": {
+  "name": "Customer sign-in",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/admin-login-desktop.jpg": {
+  "name": "Staff sign-in",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/admin-dashboard-desktop.jpg": {
+  "name": "Admin dashboard",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/users-desktop.jpg": {
+  "name": "Users",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/roles-desktop.jpg": {
+  "name": "Roles and permissions",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/audit-log-desktop.jpg": {
+  "name": "Audit log",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/company-details-desktop.jpg": {
+  "name": "Company details",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/client-information-desktop.jpg": {
+  "name": "Client information register",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/reports-desktop.jpg": {
+  "name": "Reports",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/automation-desktop.jpg": {
+  "name": "Automation rules",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/email-outbox-desktop.jpg": {
+  "name": "Email outbox",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/message-templates-desktop.jpg": {
+  "name": "Message templates",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-pipeline-desktop.jpg": {
+  "name": "CRM pipeline",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-leads-desktop.jpg": {
+  "name": "Leads",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-lead-form-desktop.jpg": {
+  "name": "New lead form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-enquiries-desktop.jpg": {
+  "name": "Enquiries",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-customers-desktop.jpg": {
+  "name": "Customers",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-customer-form-desktop.jpg": {
+  "name": "New customer form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-organisations-desktop.jpg": {
+  "name": "Organisations",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-contacts-desktop.jpg": {
+  "name": "Contacts",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-communications-desktop.jpg": {
+  "name": "Communications",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-tasks-desktop.jpg": {
+  "name": "Tasks",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-content-desktop.jpg": {
+  "name": "Website content list",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-page-editor-desktop.jpg": {
+  "name": "Page editor, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-page-editor-full-desktop.jpg": {
+  "name": "Page editor, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-new-article-desktop.jpg": {
+  "name": "New article",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-media-desktop.jpg": {
+  "name": "Documents and media",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "cms/cms-redirects-desktop.jpg": {
+  "name": "Redirects",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/products-list-desktop.jpg": {
+  "name": "Product list",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/product-details-desktop.jpg": {
+  "name": "Product details and verification, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/product-details-full-desktop.jpg": {
+  "name": "Product details and verification, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/product-form-desktop.jpg": {
+  "name": "New product form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/product-categories-desktop.jpg": {
+  "name": "Product categories",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/stock-desktop.jpg": {
+  "name": "Stock levels",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "products/warehouses-desktop.jpg": {
+  "name": "Warehouses",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "sourcing/suppliers-desktop.jpg": {
+  "name": "Suppliers",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "sourcing/supplier-form-desktop.jpg": {
+  "name": "New supplier form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "sourcing/sourcing-requests-desktop.jpg": {
+  "name": "Sourcing requests",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "sourcing/sourcing-request-form-desktop.jpg": {
+  "name": "New sourcing request form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "sourcing/supplier-quotations-desktop.jpg": {
+  "name": "Supplier quotations",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "procurement/purchase-orders-desktop.jpg": {
+  "name": "Purchase orders",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "procurement/purchase-order-form-desktop.jpg": {
+  "name": "New purchase order form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "quotations/quotations-list-desktop.jpg": {
+  "name": "Quotations",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "quotations/quotation-form-desktop.jpg": {
+  "name": "New quotation form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "orders/orders-list-desktop.jpg": {
+  "name": "Orders",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "orders/shipments-desktop.jpg": {
+  "name": "Shipments",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "support/support-tickets-desktop.jpg": {
+  "name": "Support tickets",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "support/support-ticket-form-desktop.jpg": {
+  "name": "New ticket form",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-campaigns-desktop.jpg": {
+  "name": "Campaigns",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-campaign-details-desktop.jpg": {
+  "name": "Campaign details",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-january-desktop.jpg": {
+  "name": "90-day calendar, January 2027",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-february-desktop.jpg": {
+  "name": "90-day calendar, February 2027",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-march-desktop.jpg": {
+  "name": "90-day calendar, March 2027",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-april-desktop.jpg": {
+  "name": "90-day calendar, April 2027",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-entry-desktop.jpg": {
+  "name": "Calendar entry with creative",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-creative-library-desktop.jpg": {
+  "name": "Creative library, first view",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-creative-library-full-desktop.jpg": {
+  "name": "Creative library, whole page",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-results-desktop.jpg": {
+  "name": "Results",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-social-accounts-desktop.jpg": {
+  "name": "Social accounts",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-report-content-plan-desktop.jpg": {
+  "name": "Report: Content calendar progress",
+  "view": "1440 x 900",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/admin-login-mobile.jpg": {
+  "name": "Staff sign-in",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/admin-dashboard-mobile.jpg": {
+  "name": "Admin dashboard",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "crm/crm-pipeline-mobile.jpg": {
+  "name": "CRM pipeline",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "marketing/marketing-calendar-january-mobile.jpg": {
+  "name": "90-day calendar, January 2027",
+  "view": "390 x 844",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ },
+ "admin/admin-dashboard-tablet.jpg": {
+  "name": "Admin dashboard",
+  "view": "768 x 1024",
+  "device": "Chrome",
+  "commit": "982e96d",
+  "day": "2027-01-01",
+  "result": "Pass"
+ }
+}

@@ -43,16 +43,24 @@ class TestApp : KolmanApp(), Configuration.Provider {
 @Config(application = TestApp::class, sdk = [34], qualifiers = "w411dp-h891dp-xhdpi")
 class ScreensTest {
     @get:Rule val ui = createAndroidComposeRule<MainActivity>()
-    private val live = System.getenv("KG_TEST_URL") != null; private val password = System.getenv("KG_TEST_PASSWORD").orEmpty()
+    private val pictures = System.getenv("KG_SHOTS") != null; private val live = System.getenv("KG_TEST_URL") != null && !pictures; private val password = System.getenv("KG_TEST_PASSWORD").orEmpty()
     @Before fun ready() { ui.waitForIdle() }
 
     private fun find(text: String): SemanticsNodeInteraction { ui.waitUntil(20_000) { ui.onAllNodesWithText(text, substring = true).fetchSemanticsNodes().isNotEmpty() }; return ui.onAllNodesWithText(text, substring = true).onFirst() }
     private fun reach(text: String) = apply { ui.waitUntil(20_000) { runCatching { ui.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText(text, substring = true)) }.isSuccess } }
     private fun tap(text: String) { ui.waitUntil(20_000) { ui.onAllNodes(hasText(text, substring = true) and hasClickAction()).fetchSemanticsNodes().isNotEmpty() }; ui.onAllNodes(hasText(text, substring = true) and hasClickAction()).onFirst().performClick(); ui.waitForIdle() }
-    private fun shot(name: String) { Thread.sleep(700); ui.waitForIdle(); val dir = System.getenv("KG_SHOTS") ?: return; File(dir).mkdirs(); val view = ui.activity.window.decorView; val picture = Bitmap.createBitmap(view.width, view.height, Bitmap.Config.ARGB_8888); ui.runOnUiThread { view.draw(Canvas(picture)) }; File(dir, "$name.jpg").outputStream().use { picture.compress(Bitmap.CompressFormat.JPEG, 88, it) } }
+    private fun shot(name: String) { Thread.sleep(700); ui.waitForIdle(); val dir = System.getenv("KG_SHOTS") ?: return; File(dir).mkdirs(); val view = ui.activity.window.decorView; val picture = Bitmap.createBitmap(view.width, view.height, Bitmap.Config.ARGB_8888); ui.runOnUiThread { view.draw(Canvas(picture)) }; File(dir, "android-$name.jpg").outputStream().use { picture.compress(Bitmap.CompressFormat.JPEG, 88, it) } }
     private fun signIn(email: String) { tap("Account"); find("Follow your enquiries"); ui.onNodeWithText("Email").performTextInput(email); ui.onNodeWithText("Password").performTextInput(password); ui.onAllNodes(hasText("Sign in") and hasClickAction()).onFirst().performClick() }
     private fun back() { ui.onNodeWithContentDescription("Back").assertTouchHeightIsEqualTo(48.dp).performClick(); ui.waitForIdle() }
 
+    /** The published pictures. The database behind them holds no test records, so lists show their real empty states. */
+    @Test fun `pictures for the documentation`() {
+        assumeTrue(pictures); find("Good grain, months after harvest")
+        tap("Products"); find("Grain storage"); shot("products"); tap("Grain storage"); find("Store confidently"); shot("product-range"); reach("Ask about this"); shot("product-item"); back()
+        tap("Guides"); find("Understanding grain moisture"); shot("guides"); tap("Understanding grain moisture"); find("What the number on the meter means"); shot("guide"); back()
+        tap("Home"); find("What do you need to do?"); Thread.sleep(6000); shot("home"); tap("Send an enquiry"); find("Which range?"); shot("enquiry"); ui.onAllNodes(hasText("Send enquiry") and hasClickAction()).onFirst().performScrollTo().performClick(); find("Enter your name."); shot("enquiry-errors"); back()
+        tap("Account"); find("Follow your enquiries"); shot("login"); signIn("admin@localhost"); find("Waiting for your approval"); shot("dashboard"); reach("Records"); shot("records"); reach("Leads"); ui.onAllNodes(hasText("Leads") and hasClickAction()).onFirst().performClick(); find("Nothing here"); shot("leads-empty")
+    }
     @Test fun visitor() {
         assumeTrue(live); find("Good grain, months after harvest").assertIsDisplayed(); shot("home")
         tap("Products"); find("Grain storage"); shot("products"); tap("Grain storage"); find("Store confidently"); shot("range-storage"); reach("Ask about this"); shot("range-storage-item"); back()
@@ -74,7 +82,7 @@ class ScreensTest {
         find("grain drying"); shot("staff-leads"); tap("TEST Miller B"); find("Stage"); shot("staff-lead"); reach("Save note"); ui.onNodeWithText("Add a note").performTextInput("TEST note from the app"); tap("Save note"); reach("TEST note from the app"); find("TEST note from the app").assertIsDisplayed()
     }
     @Test fun `with no server the app explains itself and keeps the enquiry`() {
-        assumeTrue(!live); find("No connection").assertIsDisplayed(); shot("offline"); tap("Account"); find("Follow your enquiries").assertIsDisplayed()
+        assumeTrue(!live && !pictures); find("No connection").assertIsDisplayed(); shot("offline"); tap("Account"); find("Follow your enquiries").assertIsDisplayed()
         val k = (ui.activity.application as KolmanApp).kolman; kotlinx.coroutines.runBlocking { k.sendEnquiry(k.newDraft("TEST", "t@test.invalid", "", "", "", "", "", "TEST")) }; assert(k.waiting.value == 1)
     }
 }

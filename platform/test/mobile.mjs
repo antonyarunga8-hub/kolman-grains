@@ -1,13 +1,14 @@
 /* Runs a phone app's tests against a real server with a throwaway database of TEST DATA.
      node platform/test/mobile.mjs [gradle tasks]    Android, :core:test when none is named
+     node platform/test/mobile.mjs --pictures        Android screenshots, from a database with no test records
      node platform/test/mobile.mjs --ios             iOS, on a Mac with Xcode 16 or later */
 import { spawn } from 'node:child_process';
 import path from 'node:path';
 import { ROOT } from '../../tools/sync.mjs';
-import { world } from './ui.mjs';
+import { world, cleanWorld } from './ui.mjs';
 import { PASSWORD } from './helpers.mjs';
-const { t } = await world(); const task = process.argv.slice(2); const cwd = path.join(ROOT, 'android');
-const env = { ...process.env, KG_TEST_URL: t.url, KG_TEST_PASSWORD: PASSWORD }; const win = process.platform === 'win32'; const ios = task[0] === '--ios';
+const pictures = process.argv[2] === '--pictures'; const { t } = await (pictures ? cleanWorld() : world()); const task = pictures ? [':app:testDebugUnitTest', '--tests', '*ScreensTest*', '--rerun-tasks'] : process.argv.slice(2); const cwd = path.join(ROOT, 'android');
+const env = { ...process.env, KG_TEST_URL: t.url, KG_TEST_PASSWORD: PASSWORD, ...(pictures && { KG_SHOTS: path.join(ROOT, 'assets/system-snapshots/android') }) }; const win = process.platform === 'win32'; const ios = task[0] === '--ios';
 if (ios && process.platform !== 'darwin') { console.error('The iOS app can only be built and tested on a Mac.'); await t.close(); process.exit(2); }
 const device = process.env.IOS_DEVICE || 'platform=iOS Simulator,name=iPhone 16';
 const run = ios

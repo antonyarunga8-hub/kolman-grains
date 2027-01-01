@@ -26,7 +26,7 @@ What was checked without a Mac: every Swift model fits real server answers, ever
 node platform/test/mobile.mjs --ios
 ```
 
-Set `IOS_DEVICE='platform=iOS Simulator,name=…'` if the default iPhone 16 is not installed. Screens are saved in `ios/build/screens.xcresult`. Export them as JPEG into `screenshots/ios/`.
+Set `IOS_DEVICE='platform=iOS Simulator,name=…'` if the default iPhone 16 is not installed. Screens are saved in `ios/build/screens.xcresult`. Export them as JPEG into `assets/system-snapshots/ios/`.
 
 ## Before the App Store
 
