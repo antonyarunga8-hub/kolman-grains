@@ -167,7 +167,7 @@ figcaption { margin-top: .75rem; }
 .site-header__inner { display: flex; align-items: center; height: var(--header-h); gap: 1.5rem; }
 
 .logo { display: inline-flex; align-items: center; min-height: 44px; flex-shrink: 0; }
-.logo img { display: block; width: auto; height: 32px; }
+.logo img { display: block; width: auto; height: 32px; background: none; }
 @media (max-width: 359px) { .site-header .logo img { height: 27px; } }
 
 .nav__link {

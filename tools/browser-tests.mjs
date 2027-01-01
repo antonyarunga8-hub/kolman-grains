@@ -98,6 +98,10 @@ for (const [label, options] of [['desktop 1440', {}], ['mobile 375', { viewport:
     ok(!bad.length, bad.join('\n'));
   });
 }
+await test('header and footer logos load and have no box behind them', {}, async page => {
+  await open(page, 'index.html'); await page.locator('.site-footer .logo').scrollIntoViewIfNeeded(); await page.waitForFunction(() => [...document.querySelectorAll('.logo img')].every(i => i.complete && i.naturalWidth));
+  eq(await page.$$eval('.logo img', x => x.map(i => getComputedStyle(i).backgroundColor)), ['rgba(0, 0, 0, 0)', 'rgba(0, 0, 0, 0)'], 'background');
+});
 await test('axe with menus open, form errors showing and each hero tab selected', {}, async page => {
   const bad = [];
   const scan = async where => { await page.evaluate(axeSource); bad.push(...(await page.evaluate(() => window.axe.run().then(r => r.violations.map(x => x.id + ': ' + x.nodes.map(n => n.target.join(' ')).slice(0, 4).join(' | '))))).map(m => `${where} ${m}`)); };
